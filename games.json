@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:00:50+00:00",
+ "updated": "2026-12-20T10:06:53+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -1554,11 +1554,11 @@
      "Team Asobi"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coba3k.jpg",
-    "rating": 90.50637452187438,
-    "rating_count": 177,
+    "rating": 90.50634232848171,
+    "rating_count": 178,
     "critic_rating": 94.14285714285714,
     "critic_count": 7,
-    "total_rating": 92.32461583236577
+    "total_rating": 92.32459973566942
    },
    "rows": [
     {
@@ -4548,11 +4548,11 @@
      "Konami"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9sn4.jpg",
-    "rating": 61.87680987149505,
-    "rating_count": 149,
+    "rating": 61.86447195161733,
+    "rating_count": 150,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 61.87680987149505
+    "total_rating": 61.86447195161733
    },
    "rows": [
     {
@@ -5528,11 +5528,11 @@
      "Remedy Entertainment"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc64f.jpg",
-    "rating": 85.16425412921802,
-    "rating_count": 53,
+    "rating": 85.16651602356164,
+    "rating_count": 54,
     "critic_rating": 88.2,
     "critic_count": 5,
-    "total_rating": 86.682127064609
+    "total_rating": 86.68325801178082
    },
    "rows": [
     {
@@ -13775,8 +13775,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 79,
+   "opencritic_id": 15392
   },
   {
    "title": "Gibbon: Beyond the Trees",
@@ -13909,8 +13909,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 73,
+   "opencritic_id": 1601
   },
   {
    "title": "Godus",
@@ -14047,8 +14047,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 84,
+   "opencritic_id": 2127
   },
   {
    "title": "Gran Turismo 2",
@@ -14416,11 +14416,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbd.jpg",
-    "rating": 89.54238177508688,
-    "rating_count": 6102,
+    "rating": 89.54197511159069,
+    "rating_count": 6103,
     "critic_rating": 88.13793103448276,
     "critic_count": 27,
-    "total_rating": 88.84015640478482
+    "total_rating": 88.83995307303672
    },
    "rows": [
     {
@@ -14492,8 +14492,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 92,
+   "opencritic_id": 163
   },
   {
    "title": "Grand Theft Auto VI",
@@ -14522,11 +14522,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 95.18471336575715,
-    "rating_count": 422,
+    "rating": 95.74147036415991,
+    "rating_count": 427,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 95.92569001621192
+    "total_rating": 96.2040685154133
    },
    "rows": [
     {
@@ -14663,8 +14663,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 86,
+   "opencritic_id": 15215
   },
   {
    "title": "GRIS",
@@ -15039,8 +15039,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 86,
+   "opencritic_id": 6512
   },
   {
    "title": "Guacamelee! Super Turbo Championship Edition",
@@ -15108,8 +15108,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 89,
+   "opencritic_id": 241
   },
   {
    "title": "Hades",
@@ -15380,8 +15380,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 74,
+   "opencritic_id": 12236
   },
   {
    "title": "Harry Potter e la Pietra Filosofale",
@@ -15848,8 +15848,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 75,
+   "opencritic_id": 4911
   },
   {
    "title": "hocus",
@@ -15986,8 +15986,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 84,
+   "opencritic_id": 13898
   },
   {
    "title": "Holstin",
@@ -16349,11 +16349,11 @@
      "Guerrilla Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2gvu.jpg",
-    "rating": 85.40210480759558,
+    "rating": 85.4156171340488,
     "rating_count": 389,
     "critic_rating": 91.8,
     "critic_count": 10,
-    "total_rating": 88.60105240379778
+    "total_rating": 88.60780856702439
    },
    "rows": [
     {
@@ -16484,11 +16484,11 @@
      "Guerrilla Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2una.jpg",
-    "rating": 87.2659641482164,
-    "rating_count": 2502,
+    "rating": 87.26658555909924,
+    "rating_count": 2503,
     "critic_rating": 88.84615384615384,
     "critic_count": 26,
-    "total_rating": 88.05605899718512
+    "total_rating": 88.05636970262654
    },
    "rows": [
     {
@@ -16627,8 +16627,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 79,
+   "opencritic_id": 10977
   },
   {
    "title": "Hyper Light Drifter",
@@ -17638,11 +17638,11 @@
      "Hazelight Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob22v.jpg",
-    "rating": 88.24820572116414,
-    "rating_count": 1203,
+    "rating": 88.2472128228807,
+    "rating_count": 1205,
     "critic_rating": 90.26666666666667,
     "critic_count": 15,
-    "total_rating": 89.2574361939154
+    "total_rating": 89.25693974477369
    },
    "rows": [
     {
@@ -21075,11 +21075,11 @@
      "Insomniac Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobg1k.jpg",
-    "rating": 84.47448662076877,
-    "rating_count": 400,
+    "rating": 84.48508891044156,
+    "rating_count": 401,
     "critic_rating": 82.33333333333333,
     "critic_count": 12,
-    "total_rating": 83.40390997705106
+    "total_rating": 83.40921112188744
    },
    "rows": [
     {
@@ -21176,11 +21176,11 @@
      "Insomniac Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3ujf.jpg",
-    "rating": 88.56744741000107,
-    "rating_count": 18,
+    "rating": 89.07940041855647,
+    "rating_count": 19,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 88.56744741000107
+    "total_rating": 89.07940041855647
    },
    "rows": [
     {
@@ -27648,11 +27648,11 @@
      "Rockstar San Diego"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lcv.jpg",
-    "rating": 89.06165377547683,
-    "rating_count": 2609,
+    "rating": 89.06144932911191,
+    "rating_count": 2610,
     "critic_rating": 91.8,
     "critic_count": 8,
-    "total_rating": 90.43082688773842
+    "total_rating": 90.43072466455595
    },
    "rows": [
     {
@@ -27719,7 +27719,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
     "rating": 93.32262874394445,
-    "rating_count": 3992,
+    "rating_count": 3993,
     "critic_rating": 94.05882352941177,
     "critic_count": 17,
     "total_rating": 93.69072613667811
@@ -30463,11 +30463,11 @@
      "EXBO"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclej.jpg",
-    "rating": 81.94248696174105,
-    "rating_count": 122,
+    "rating": 81.97621216138242,
+    "rating_count": 123,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 81.94248696174105
+    "total_rating": 81.97621216138242
    },
    "rows": [
     {
@@ -32911,7 +32911,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7f.jpg",
     "rating": 92.72472074466953,
-    "rating_count": 3671,
+    "rating_count": 3672,
     "critic_rating": 91.53846153846153,
     "critic_count": 13,
     "total_rating": 92.13159114156554
@@ -33151,7 +33151,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ziw.jpg",
     "rating": 90.39117222739449,
-    "rating_count": 1860,
+    "rating_count": 1861,
     "critic_rating": 95.18181818181819,
     "critic_count": 11,
     "total_rating": 92.78649520460634

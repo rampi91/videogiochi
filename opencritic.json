@@ -2383,5 +2383,354 @@
    }
   ],
   "checked": "2026-12-19T10:00:58+00:00"
+ },
+ "GNOG": {
+  "status": "ok",
+  "oc_id": 1601,
+  "name": "GNOG",
+  "year": 2017,
+  "score": 73,
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "GTA Mission Pack #1: London 1969": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 10810,
+    "name": "Combat Mission Black Sea",
+    "dist": 0.77272725
+   },
+   {
+    "oc_id": 14430,
+    "name": "Rough Landing Mission and Weapon Pack DLC",
+    "dist": 0.74545455
+   },
+   {
+    "oc_id": 14621,
+    "name": "Mission 1985",
+    "dist": 0.6875
+   }
+  ],
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Gear Up": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 2986,
+    "name": "Grow Up!",
+    "dist": 0.6666666
+   },
+   {
+    "oc_id": 7402,
+    "name": "Gears 5",
+    "dist": 0.6666666
+   },
+   {
+    "oc_id": 1612,
+    "name": "Gear Gauntlet",
+    "dist": 0.6875
+   }
+  ],
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Get aCC_e55": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 9400,
+    "name": "Get Packed",
+    "dist": 0.78947365
+   },
+   {
+    "oc_id": 4362,
+    "name": "Get Even",
+    "dist": 0.6875
+   },
+   {
+    "oc_id": 9822,
+    "name": "Get 10 Quest",
+    "dist": 0.8095238
+   }
+  ],
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Ghostbusters: The Video Game": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 8266,
+    "name": "Ghostbusters: The Video Game Remastered",
+    "dist": 0.25
+   },
+   {
+    "oc_id": 15882,
+    "name": "Bluey: The Videogame",
+    "dist": 0.6571429
+   },
+   {
+    "oc_id": 988,
+    "name": "Rambo: The Video Game",
+    "dist": 0.5454545
+   }
+  ],
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Ghostrunner 2": {
+  "status": "ok",
+  "oc_id": 15392,
+  "name": "Ghostrunner 2",
+  "year": 2023,
+  "score": 79,
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Ghost’n Brothers 1-Bit": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 9026,
+    "name": "Lost Brothers",
+    "dist": 0.6
+   },
+   {
+    "oc_id": 6628,
+    "name": "My Brother Rabbit",
+    "dist": 0.7
+   },
+   {
+    "oc_id": 18786,
+    "name": "The Brothers Hotel",
+    "dist": 0.7
+   }
+  ],
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Godus": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 21270,
+    "name": "Exodus",
+    "dist": 0.7
+   },
+   {
+    "oc_id": 11218,
+    "name": "Godstrike",
+    "dist": 0.7692308
+   },
+   {
+    "oc_id": 20337,
+    "name": "Gecko Gods",
+    "dist": 0.7692308
+   }
+  ],
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Gone Home": {
+  "status": "ok",
+  "oc_id": 2127,
+  "name": "Gone Home",
+  "year": 2013,
+  "score": 84,
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Gran Turismo 2": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 12715,
+    "name": "Gran Turismo 7",
+    "year": 2022,
+    "dist": 0.2352941,
+    "score": 87
+   }
+  ],
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Gran Turismo 5": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 12715,
+    "name": "Gran Turismo 7",
+    "year": 2022,
+    "dist": 0.2352941,
+    "score": 87
+   }
+  ],
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Grand Theft Auto": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 163,
+    "name": "Grand Theft Auto V",
+    "year": 2014,
+    "dist": 0.10526317,
+    "score": 92
+   },
+   {
+    "oc_id": 16209,
+    "name": "Grand Theft Auto IV",
+    "year": 2008,
+    "dist": 0.14999998,
+    "score": 93
+   },
+   {
+    "oc_id": 15398,
+    "name": "Grand Theft Auto VI",
+    "year": 2026,
+    "dist": 0.14999998,
+    "score": 98
+   }
+  ],
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Grand Theft Auto II": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 12065,
+    "name": "Grand Theft Auto III",
+    "year": 2002,
+    "dist": 0.047619045,
+    "score": null
+   },
+   {
+    "oc_id": 16209,
+    "name": "Grand Theft Auto IV",
+    "year": 2008,
+    "dist": 0.18181819,
+    "score": 93
+   },
+   {
+    "oc_id": 15398,
+    "name": "Grand Theft Auto VI",
+    "year": 2026,
+    "dist": 0.26086956,
+    "score": 98
+   }
+  ],
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Grand Theft Auto V": {
+  "status": "ok",
+  "oc_id": 163,
+  "name": "Grand Theft Auto V",
+  "year": 2014,
+  "score": 92,
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Gravity Circuit": {
+  "status": "ok",
+  "oc_id": 15215,
+  "name": "Gravity Circuit",
+  "year": 2023,
+  "score": 86,
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Guacamelee!": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 6512,
+    "name": "Guacamelee! 2",
+    "year": 2018,
+    "dist": 0.15384614,
+    "score": 86
+   }
+  ],
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Guacamelee! 2": {
+  "status": "ok",
+  "oc_id": 6512,
+  "name": "Guacamelee! 2",
+  "year": 2018,
+  "score": 86,
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Guacamelee! Super Turbo Championship Edition": {
+  "status": "ok",
+  "oc_id": 241,
+  "name": "Guacamelee! Super Turbo Championship Edition",
+  "year": 2014,
+  "score": 89,
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "HELI 100": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 7254,
+    "name": "Helheim",
+    "dist": 0.78571427
+   },
+   {
+    "oc_id": 9317,
+    "name": "HellSign",
+    "dist": 0.8
+   },
+   {
+    "oc_id": 5036,
+    "name": "Heliborne",
+    "dist": 0.73333335
+   }
+  ],
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "HUMANKIND": {
+  "status": "ok",
+  "oc_id": 10977,
+  "name": "Humankind",
+  "year": 2021,
+  "score": 79,
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Happy Game": {
+  "status": "ok",
+  "oc_id": 12236,
+  "name": "Happy Game",
+  "year": 2021,
+  "score": 74,
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Harry Potter e la Pietra Filosofale": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 17116,
+    "name": "Harry Potter: Quidditch Champions",
+    "dist": 0.76363635
+   },
+   {
+    "oc_id": 3396,
+    "name": "LEGO Harry Potter Collection",
+    "dist": 0.72
+   },
+   {
+    "oc_id": 10753,
+    "name": "Harry Potter: Puzzles & Spells",
+    "dist": 0.7346939
+   }
+  ],
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Hob": {
+  "status": "ok",
+  "oc_id": 4911,
+  "name": "Hob",
+  "year": 2017,
+  "score": 75,
+  "checked": "2026-12-20T10:07:01+00:00"
+ },
+ "Hogwarts Legacy": {
+  "status": "ok",
+  "oc_id": 13898,
+  "name": "Hogwarts Legacy",
+  "year": 2023,
+  "score": 84,
+  "checked": "2026-12-20T10:07:01+00:00"
  }
 }

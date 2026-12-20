@@ -2,7 +2,7 @@
 
 Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i candidati, comunicalo a Claude con l'ID OpenCritic.
 
-## Nessun risultato (87)
+## Nessun risultato (95)
 
 - **2 Dreams** (anno 2014)
     - Dreams (?), ID OpenCritic 8786, distanza 0.22222221
@@ -352,8 +352,40 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - A Sky Full of Stars (?), ID OpenCritic 5309, distanza 0.2631579
     - Sea of Stars (?), ID OpenCritic 15003, distanza 0.4705882
     - Ella Stars (?), ID OpenCritic 20061, distanza 0.68421054
+- **GTA Mission Pack #1: London 1969** (anno 1999)
+    - Combat Mission Black Sea (?), ID OpenCritic 10810, distanza 0.77272725
+    - Rough Landing Mission and Weapon Pack DLC (?), ID OpenCritic 14430, distanza 0.74545455
+    - Mission 1985 (?), ID OpenCritic 14621, distanza 0.6875
+- **Gear Up** (anno 2014)
+    - Grow Up! (?), ID OpenCritic 2986, distanza 0.6666666
+    - Gears 5 (?), ID OpenCritic 7402, distanza 0.6666666
+    - Gear Gauntlet (?), ID OpenCritic 1612, distanza 0.6875
+- **Get aCC_e55** (anno 2019)
+    - Get Packed (?), ID OpenCritic 9400, distanza 0.78947365
+    - Get Even (?), ID OpenCritic 4362, distanza 0.6875
+    - Get 10 Quest (?), ID OpenCritic 9822, distanza 0.8095238
+- **Ghostbusters: The Video Game** (anno 2014)
+    - Ghostbusters: The Video Game Remastered (?), ID OpenCritic 8266, distanza 0.25
+    - Bluey: The Videogame (?), ID OpenCritic 15882, distanza 0.6571429
+    - Rambo: The Video Game (?), ID OpenCritic 988, distanza 0.5454545
+- **Ghost’n Brothers 1-Bit** (anno 2020)
+    - Lost Brothers (?), ID OpenCritic 9026, distanza 0.6
+    - My Brother Rabbit (?), ID OpenCritic 6628, distanza 0.7
+    - The Brothers Hotel (?), ID OpenCritic 18786, distanza 0.7
+- **Godus** (anno 2013)
+    - Exodus (?), ID OpenCritic 21270, distanza 0.7
+    - Godstrike (?), ID OpenCritic 11218, distanza 0.7692308
+    - Gecko Gods (?), ID OpenCritic 20337, distanza 0.7692308
+- **HELI 100** (anno 2019)
+    - Helheim (?), ID OpenCritic 7254, distanza 0.78571427
+    - HellSign (?), ID OpenCritic 9317, distanza 0.8
+    - Heliborne (?), ID OpenCritic 5036, distanza 0.73333335
+- **Harry Potter e la Pietra Filosofale** (anno 2001)
+    - Harry Potter: Quidditch Champions (?), ID OpenCritic 17116, distanza 0.76363635
+    - LEGO Harry Potter Collection (?), ID OpenCritic 3396, distanza 0.72
+    - Harry Potter: Puzzles & Spells (?), ID OpenCritic 10753, distanza 0.7346939
 
-## Da controllare (anno diverso o più risultati) (9)
+## Da controllare (anno diverso o più risultati) (14)
 
 - **Borderlands** (anno 2009)
     - Borderlands 3 (2019), ID OpenCritic 7656, distanza 0.14285713
@@ -380,5 +412,19 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Final Fantasy VII (2013), ID OpenCritic 1566, distanza 0.3
 - **Five Nights at Freddy’s: Into the Pit** (anno 2024)
     - Five Nights at Freddy's: Into the Pit (2019), ID OpenCritic 17144, distanza 0.13157892
+- **Gran Turismo 2** (anno 1999)
+    - Gran Turismo 7 (2022), ID OpenCritic 12715, distanza 0.2352941
+- **Gran Turismo 5** (anno 2010)
+    - Gran Turismo 7 (2022), ID OpenCritic 12715, distanza 0.2352941
+- **Grand Theft Auto** (anno 1997)
+    - Grand Theft Auto V (2014), ID OpenCritic 163, distanza 0.10526317
+    - Grand Theft Auto IV (2008), ID OpenCritic 16209, distanza 0.14999998
+    - Grand Theft Auto VI (2026), ID OpenCritic 15398, distanza 0.14999998
+- **Grand Theft Auto II** (anno 1999)
+    - Grand Theft Auto III (2002), ID OpenCritic 12065, distanza 0.047619045
+    - Grand Theft Auto IV (2008), ID OpenCritic 16209, distanza 0.18181819
+    - Grand Theft Auto VI (2026), ID OpenCritic 15398, distanza 0.26086956
+- **Guacamelee!** (anno 2013)
+    - Guacamelee! 2 (2018), ID OpenCritic 6512, distanza 0.15384614
 
-Riepilogo: voti trovati 45, abbinati senza voto 4, ancora da cercare 249. Richieste oggi: 36 (ricerche 24). Fermato: budget giornaliero esaurito.
+Riepilogo: voti trovati 56, abbinati senza voto 4, ancora da cercare 225. Richieste oggi: 44 (ricerche 24). Fermato: budget giornaliero esaurito.
