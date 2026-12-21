@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:06:53+00:00",
+ "updated": "2026-12-21T11:47:13+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -1554,11 +1554,11 @@
      "Team Asobi"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coba3k.jpg",
-    "rating": 90.50634232848171,
-    "rating_count": 178,
+    "rating": 90.50372179786496,
+    "rating_count": 179,
     "critic_rating": 94.14285714285714,
     "critic_count": 7,
-    "total_rating": 92.32459973566942
+    "total_rating": 92.32328947036105
    },
    "rows": [
     {
@@ -6847,7 +6847,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaih8.jpg",
     "rating": 83.50616607753383,
-    "rating_count": 1693,
+    "rating_count": 1694,
     "critic_rating": 75.23809523809524,
     "critic_count": 21,
     "total_rating": 79.37213065781454
@@ -9044,11 +9044,11 @@
      "Yak & co"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2j04.jpg",
-    "rating": 68.9799743352676,
-    "rating_count": 18,
+    "rating": 68.98054443333201,
+    "rating_count": 19,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 68.9799743352676
+    "total_rating": 68.98054443333201
    },
    "rows": [
     {
@@ -11429,7 +11429,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2073.jpg",
     "rating": 67.65357119277508,
-    "rating_count": 96,
+    "rating_count": 95,
     "critic_rating": 79.5,
     "critic_count": 4,
     "total_rating": 73.57678559638754
@@ -14210,7 +14210,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lb0.jpg",
     "rating": 74.94178930368227,
-    "rating_count": 512,
+    "rating_count": 511,
     "critic_rating": 80.0,
     "critic_count": 1,
     "total_rating": 77.47089465184114
@@ -14278,7 +14278,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lb2.jpg",
     "rating": 78.4646360908688,
-    "rating_count": 555,
+    "rating_count": 554,
     "critic_rating": 70.0,
     "critic_count": 1,
     "total_rating": 74.2323180454344
@@ -14522,11 +14522,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 95.74147036415991,
-    "rating_count": 427,
+    "rating": 95.73532166670219,
+    "rating_count": 430,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 96.2040685154133
+    "total_rating": 96.20099416668444
    },
    "rows": [
     {
@@ -16187,8 +16187,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 79,
+   "opencritic_id": 2074
   },
   {
    "title": "Hopetown",
@@ -16728,8 +16728,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 84,
+   "opencritic_id": 1558
   },
   {
    "title": "Il Detective del lato Oscuro",
@@ -16854,8 +16854,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 73,
+   "opencritic_id": 11612
   },
   {
    "title": "inFAMOUS",
@@ -17132,8 +17132,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 65,
+   "opencritic_id": 5384
   },
   {
    "title": "INSIDE",
@@ -17206,8 +17206,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 91,
+   "opencritic_id": 2848
   },
   {
    "title": "Insurmountable",
@@ -17273,8 +17273,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 74,
+   "opencritic_id": 11283
   },
   {
    "title": "Intergalactic: The Heretic Prophet",
@@ -17407,8 +17407,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 88,
+   "opencritic_id": 5606
   },
   {
    "title": "Into the Dim",
@@ -17541,7 +17541,7 @@
     }
    ],
    "critica": null,
-   "opencritic_id": null
+   "opencritic_id": 3610
   },
   {
    "title": "Islets",
@@ -17609,8 +17609,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 79,
+   "opencritic_id": 13586
   },
   {
    "title": "It Takes Two",
@@ -17639,7 +17639,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob22v.jpg",
     "rating": 88.2472128228807,
-    "rating_count": 1205,
+    "rating_count": 1206,
     "critic_rating": 90.26666666666667,
     "critic_count": 15,
     "total_rating": 89.25693974477369
@@ -17681,8 +17681,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 88,
+   "opencritic_id": 10974
   },
   {
    "title": "JELLIES!",
@@ -17926,8 +17926,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 79,
+   "opencritic_id": 1800
   },
   {
    "title": "Journey",
@@ -18065,8 +18065,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 79,
+   "opencritic_id": 11576
   },
   {
    "title": "Just Cause 4",
@@ -18135,8 +18135,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 68,
+   "opencritic_id": 6220
   },
   {
    "title": "Just Die Already",
@@ -18204,8 +18204,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 63,
+   "opencritic_id": 11398
   },
   {
    "title": "KAMI 2",
@@ -18335,7 +18335,7 @@
     }
    ],
    "critica": null,
-   "opencritic_id": null
+   "opencritic_id": 6489
   },
   {
    "title": "KID A MNESIA EXHIBITION",
@@ -18437,7 +18437,7 @@
     }
    ],
    "critica": null,
-   "opencritic_id": null
+   "opencritic_id": 12508
   },
   {
    "title": "Kid Dracula",
@@ -18464,7 +18464,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9o2.jpg",
     "rating": 69.08581042790202,
-    "rating_count": 18,
+    "rating_count": 17,
     "critic_rating": null,
     "critic_count": null,
     "total_rating": 69.08581042790202
@@ -24306,7 +24306,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codglm.jpg",
     "rating": 82.55527358418905,
-    "rating_count": 258,
+    "rating_count": 257,
     "critic_rating": 100.0,
     "critic_count": 0,
     "total_rating": 91.27763679209453
@@ -27718,11 +27718,11 @@
      "Rockstar Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
-    "rating": 93.32262874394445,
-    "rating_count": 3993,
+    "rating": 93.3227475661867,
+    "rating_count": 3995,
     "critic_rating": 94.05882352941177,
     "critic_count": 17,
-    "total_rating": 93.69072613667811
+    "total_rating": 93.69078554779924
    },
    "rows": [
     {
@@ -32910,11 +32910,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7f.jpg",
-    "rating": 92.72472074466953,
-    "rating_count": 3672,
+    "rating": 92.7246785358634,
+    "rating_count": 3673,
     "critic_rating": 91.53846153846153,
     "critic_count": 13,
-    "total_rating": 92.13159114156554
+    "total_rating": 92.13157003716248
    },
    "rows": [
     {

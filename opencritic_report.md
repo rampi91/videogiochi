@@ -2,7 +2,7 @@
 
 Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i candidati, comunicalo a Claude con l'ID OpenCritic.
 
-## Nessun risultato (95)
+## Nessun risultato (102)
 
 - **2 Dreams** (anno 2014)
     - Dreams (?), ID OpenCritic 8786, distanza 0.22222221
@@ -384,8 +384,36 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Harry Potter: Quidditch Champions (?), ID OpenCritic 17116, distanza 0.76363635
     - LEGO Harry Potter Collection (?), ID OpenCritic 3396, distanza 0.72
     - Harry Potter: Puzzles & Spells (?), ID OpenCritic 10753, distanza 0.7346939
+- **Home** (anno 2012)
+    - Homeless (?), ID OpenCritic 17931, distanza 0.6
+    - Homebody (?), ID OpenCritic 15026, distanza 0.6
+    - Homeseek (?), ID OpenCritic 15216, distanza 0.6
+- **Il Detective del lato Oscuro** (anno 2017)
+    - Detective - The Test (?), ID OpenCritic 18372, distanza 0.71428573
+    - Detective Gallo (?), ID OpenCritic 6511, distanza 0.6969697
+    - Detective Dotson (?), ID OpenCritic 18444, distanza 0.6969697
+- **Ingress** (anno 2013)
+    - Inglorious (?), ID OpenCritic 7010, distanza 0.8125
+    - Inklings (?), ID OpenCritic 3416, distanza 0.78571427
+    - Inverness Nights (?), ID OpenCritic 4650, distanza 0.8095238
+- **Into the Dim** (anno 2015)
+    - Into the Pit (?), ID OpenCritic 12168, distanza 0.4705882
+    - Into the Radius (?), ID OpenCritic 9944, distanza 0.55
+    - Into The Grid (?), ID OpenCritic 20724, distanza 0.5
+- **JELLIES!** (anno 2014)
+    - Elli (?), ID OpenCritic 7170, distanza 0.8181818
+    - Jello (?), ID OpenCritic 17081, distanza 0.6
+    - Telling Lies (?), ID OpenCritic 8168, distanza 0.6875
+- **Jelly Splash** (anno 2013)
+    - Splasher (?), ID OpenCritic 3739, distanza 0.625
+    - Jelly & Toast (?), ID OpenCritic 19978, distanza 0.68421054
+    - Jelly Troops (?), ID OpenCritic 19398, distanza 0.7
+- **KAMI 2** (anno 2017)
+    - KAMUI (?), ID OpenCritic 13359, distanza 0.7
+    - KAMIKO (?), ID OpenCritic 4245, distanza 0.6
+    - Aragami 2 (?), ID OpenCritic 11962, distanza 0.6923077
 
-## Da controllare (anno diverso o più risultati) (14)
+## Da controllare (anno diverso o più risultati) (15)
 
 - **Borderlands** (anno 2009)
     - Borderlands 3 (2019), ID OpenCritic 7656, distanza 0.14285713
@@ -426,5 +454,7 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Grand Theft Auto VI (2026), ID OpenCritic 15398, distanza 0.26086956
 - **Guacamelee!** (anno 2013)
     - Guacamelee! 2 (2018), ID OpenCritic 6512, distanza 0.15384614
+- **Journey** (anno 2012)
+    - Journey (2015), ID OpenCritic 1436, distanza 0
 
-Riepilogo: voti trovati 56, abbinati senza voto 4, ancora da cercare 225. Richieste oggi: 44 (ricerche 24). Fermato: budget giornaliero esaurito.
+Riepilogo: voti trovati 69, abbinati senza voto 7, ancora da cercare 201. Richieste oggi: 41 (ricerche 24). Fermato: budget giornaliero esaurito.
