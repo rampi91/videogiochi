@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:47:13+00:00",
+ "updated": "2026-12-22T11:32:52+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -4823,11 +4823,11 @@
      "Extremely OK Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9dh.jpg",
-    "rating": 86.7097769236473,
-    "rating_count": 1495,
+    "rating": 86.70519883090678,
+    "rating_count": 1497,
     "critic_rating": 91.3,
     "critic_count": 10,
-    "total_rating": 89.00488846182364
+    "total_rating": 89.00259941545339
    },
    "rows": [
     {
@@ -14522,11 +14522,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 95.73532166670219,
-    "rating_count": 430,
+    "rating": 95.76001501207388,
+    "rating_count": 437,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 96.20099416668444
+    "total_rating": 96.21334083937028
    },
    "rows": [
     {
@@ -15203,11 +15203,11 @@
      "Supergiant Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaknx.jpg",
-    "rating": 88.5974932741587,
-    "rating_count": 184,
+    "rating": 88.59828584659347,
+    "rating_count": 186,
     "critic_rating": 93.0,
     "critic_count": 4,
-    "total_rating": 90.79874663707935
+    "total_rating": 90.79914292329673
    },
    "rows": [
     {
@@ -18645,8 +18645,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 72,
+   "opencritic_id": 1561
   },
   {
    "title": "Kingdom: New Lands",
@@ -18717,8 +18717,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 73,
+   "opencritic_id": 4836
   },
   {
    "title": "Kingdom Two Crowns",
@@ -18788,8 +18788,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 78,
+   "opencritic_id": 7022
   },
   {
    "title": "Last Day of June",
@@ -18856,8 +18856,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 73,
+   "opencritic_id": 4618
   },
   {
    "title": "Last Harbor",
@@ -19268,8 +19268,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 75,
+   "opencritic_id": 3641
   },
   {
    "title": "LET IT DIE",
@@ -19607,8 +19607,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 61,
+   "opencritic_id": 332
   },
   {
    "title": "Light No Fire",
@@ -19749,7 +19749,7 @@
     }
    ],
    "critica": null,
-   "opencritic_id": null
+   "opencritic_id": 19474
   },
   {
    "title": "Linea: Illuminazione interior",
@@ -20000,8 +20000,8 @@
      ]
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 79,
+   "opencritic_id": 4206
   },
   {
    "title": "Little Nightmares I & II Bundle",
@@ -20158,8 +20158,8 @@
      ]
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 83,
+   "opencritic_id": 10644
   },
   {
    "title": "Little Nightmares III",
@@ -20263,8 +20263,8 @@
      ]
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 71,
+   "opencritic_id": 19022
   },
   {
    "title": "LittleBigPlanet",
@@ -20664,8 +20664,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 80,
+   "opencritic_id": 18947
   },
   {
    "title": "Maneater",
@@ -20736,8 +20736,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 71,
+   "opencritic_id": 9503
   },
   {
    "title": "Mario Kart Tour",
@@ -24447,7 +24447,7 @@
      "Starry Studio",
      "Starry Studio"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpck.jpg",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0y2.jpg",
     "rating": 65.53368072937704,
     "rating_count": 97,
     "critic_rating": 84.5,
@@ -24475,10 +24475,10 @@
      ],
      "Note": null,
      "Dispositivo": [
-      "Non installato"
+      "Installato su PS5"
      ],
      "Lista dei desideri": null,
-     "Completamento": "Da iniziare",
+     "Completamento": "In sospeso",
      "Ricerca": null,
      "Edizione": [
       "Standard"
@@ -24853,11 +24853,11 @@
      "Mobius Digital"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65ac.jpg",
-    "rating": 89.26659188025167,
-    "rating_count": 904,
+    "rating": 89.52392336580922,
+    "rating_count": 905,
     "critic_rating": 84.71428571428571,
     "critic_count": 7,
-    "total_rating": 86.9904387972687
+    "total_rating": 87.11910454004746
    },
    "rows": [
     {
@@ -32426,11 +32426,11 @@
      "Double Fine Productions"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7aig.jpg",
-    "rating": 71.45670274070656,
-    "rating_count": 80,
+    "rating": 71.45292189722831,
+    "rating_count": 81,
     "critic_rating": 70.36363636363636,
     "critic_count": 11,
-    "total_rating": 70.91016955217145
+    "total_rating": 70.90827913043233
    },
    "rows": [
     {
@@ -32840,11 +32840,11 @@
      "Starward Industries"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co61ol.jpg",
-    "rating": 71.04203799818512,
-    "rating_count": 89,
+    "rating": 71.0396361651434,
+    "rating_count": 90,
     "critic_rating": 79.0,
     "critic_count": 5,
-    "total_rating": 75.02101899909256
+    "total_rating": 75.0198180825717
    },
    "rows": [
     {
@@ -36879,7 +36879,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co207z.jpg",
     "rating": 78.87062890538016,
-    "rating_count": 39,
+    "rating_count": 38,
     "critic_rating": null,
     "critic_count": null,
     "total_rating": 78.87062890538016

@@ -3020,5 +3020,313 @@
   "year": 2018,
   "score": null,
   "checked": "2026-12-21T11:47:19+00:00"
+ },
+ "King Rabbit - Puzzle": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 18002,
+    "name": "Pocket Puzzle",
+    "dist": 0.72
+   },
+   {
+    "oc_id": 16850,
+    "name": "Let's Puzzle",
+    "dist": 0.72
+   },
+   {
+    "oc_id": 18536,
+    "name": "Cat & Rabbit Pizza Farming",
+    "dist": 0.7058823
+   }
+  ],
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "Kingdom Come: Deliverance": {
+  "status": "ok",
+  "oc_id": 1561,
+  "name": "Kingdom Come: Deliverance",
+  "year": 2018,
+  "score": 72,
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "Kingdom Two Crowns": {
+  "status": "ok",
+  "oc_id": 7022,
+  "name": "Kingdom Two Crowns",
+  "year": 2018,
+  "score": 78,
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "Kingdom: New Lands": {
+  "status": "ok",
+  "oc_id": 4836,
+  "name": "Kingdom: New Lands",
+  "year": 2016,
+  "score": 73,
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "LEGO Builder’s Journey": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 11574,
+    "name": "Lego Builder's Journey",
+    "year": 2021,
+    "dist": 0.19999999,
+    "score": 77
+   }
+  ],
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "LEGO Star Wars: La Saga Completa": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 9901,
+    "name": "Lego Star Wars: The Skywalker Saga",
+    "dist": 0.55813956
+   },
+   {
+    "oc_id": 20795,
+    "name": "Star Wars Zero Company",
+    "dist": 0.64102566
+   },
+   {
+    "oc_id": 11179,
+    "name": "Star Wars: Republic Commando",
+    "dist": 0.71111107
+   }
+  ],
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "LOVE": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 7313,
+    "name": "LOVE",
+    "year": 2014,
+    "dist": 0,
+    "score": 63
+   }
+  ],
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "Last Day of June": {
+  "status": "ok",
+  "oc_id": 4618,
+  "name": "Last Day of June",
+  "year": 2017,
+  "score": 73,
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "Last Voyage": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 10953,
+    "name": "Voyage",
+    "dist": 0.4166667
+   },
+   {
+    "oc_id": 20297,
+    "name": "Last Flag",
+    "dist": 0.7058823
+   },
+   {
+    "oc_id": 19133,
+    "name": "LEGO Voyagers",
+    "dist": 0.6315789
+   }
+  ],
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "Leap Day": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 14453,
+    "name": "LEAP",
+    "dist": 0.44444442
+   },
+   {
+    "oc_id": 2537,
+    "name": "Leap of Fate",
+    "dist": 0.7058823
+   },
+   {
+    "oc_id": 17035,
+    "name": "Hannah's Day",
+    "dist": 0.7777778
+   }
+  ],
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "Let It Die": {
+  "status": "ok",
+  "oc_id": 3641,
+  "name": "Let it Die",
+  "year": 2016,
+  "score": 75,
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "Lifeless Planet": {
+  "status": "ok",
+  "oc_id": 332,
+  "name": "Lifeless Planet",
+  "year": 2014,
+  "score": 61,
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "Limbo": {
+  "status": "ok",
+  "oc_id": 19474,
+  "name": "LIMBO",
+  "year": 2011,
+  "score": null,
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "Linea: Illuminazione interior": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 1385,
+    "name": "Alone in the Dark: Illumination",
+    "dist": 0.73913044
+   },
+   {
+    "oc_id": 15728,
+    "name": "Illuminaria",
+    "dist": 0.75
+   },
+   {
+    "oc_id": 18741,
+    "name": "Linea: An Innerlight Game",
+    "dist": 0.82222223
+   }
+  ],
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "Little Nightmares": {
+  "status": "ok",
+  "oc_id": 4206,
+  "name": "Little Nightmares",
+  "year": 2017,
+  "score": 79,
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "Little Nightmares II": {
+  "status": "ok",
+  "oc_id": 10644,
+  "name": "Little Nightmares II",
+  "year": 2021,
+  "score": 83,
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "Little Nightmares III": {
+  "status": "ok",
+  "oc_id": 19022,
+  "name": "Little Nightmares III",
+  "year": 2025,
+  "score": 71,
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "LittleBigPlanet": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 162,
+    "name": "LittleBigPlanet 3",
+    "year": 2014,
+    "dist": 0.111111104,
+    "score": 79
+   }
+  ],
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "Logos Quiz": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 11117,
+    "name": "Papa's Quiz",
+    "dist": 0.7222222
+   },
+   {
+    "oc_id": 17915,
+    "name": "Bright Side: Quiz",
+    "dist": 0.7826087
+   },
+   {
+    "oc_id": 3195,
+    "name": "DOGOS",
+    "dist": 0.78571427
+   }
+  ],
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "Luto": {
+  "status": "ok",
+  "oc_id": 18947,
+  "name": "Luto",
+  "year": 2025,
+  "score": 80,
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "METAL SLUG 2": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 4982,
+    "name": "Metal Slug X",
+    "year": 2012,
+    "dist": 0.26666665,
+    "score": null
+   }
+  ],
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "METAL SLUG 3": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 4982,
+    "name": "Metal Slug X",
+    "year": 2012,
+    "dist": 0.26666665,
+    "score": null
+   }
+  ],
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "Maneater": {
+  "status": "ok",
+  "oc_id": 9503,
+  "name": "Maneater",
+  "year": 2020,
+  "score": 71,
+  "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "Mario Kart Tour": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 18333,
+    "name": "Mario Kart World",
+    "dist": 0.5
+   },
+   {
+    "oc_id": 1064,
+    "name": "Mario Kart 8",
+    "dist": 0.3888889
+   },
+   {
+    "oc_id": 2404,
+    "name": "Mario Party: Island Tour",
+    "dist": 0.57142854
+   }
+  ],
+  "checked": "2026-12-22T11:33:00+00:00"
  }
 }

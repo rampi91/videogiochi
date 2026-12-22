@@ -2,7 +2,7 @@
 
 Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i candidati, comunicalo a Claude con l'ID OpenCritic.
 
-## Nessun risultato (102)
+## Nessun risultato (109)
 
 - **2 Dreams** (anno 2014)
     - Dreams (?), ID OpenCritic 8786, distanza 0.22222221
@@ -412,8 +412,36 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - KAMUI (?), ID OpenCritic 13359, distanza 0.7
     - KAMIKO (?), ID OpenCritic 4245, distanza 0.6
     - Aragami 2 (?), ID OpenCritic 11962, distanza 0.6923077
+- **King Rabbit - Puzzle** (anno 2019)
+    - Pocket Puzzle (?), ID OpenCritic 18002, distanza 0.72
+    - Let's Puzzle (?), ID OpenCritic 16850, distanza 0.72
+    - Cat & Rabbit Pizza Farming (?), ID OpenCritic 18536, distanza 0.7058823
+- **LEGO Star Wars: La Saga Completa** (anno 2013)
+    - Lego Star Wars: The Skywalker Saga (?), ID OpenCritic 9901, distanza 0.55813956
+    - Star Wars Zero Company (?), ID OpenCritic 20795, distanza 0.64102566
+    - Star Wars: Republic Commando (?), ID OpenCritic 11179, distanza 0.71111107
+- **Last Voyage** (anno 2015)
+    - Voyage (?), ID OpenCritic 10953, distanza 0.4166667
+    - Last Flag (?), ID OpenCritic 20297, distanza 0.7058823
+    - LEGO Voyagers (?), ID OpenCritic 19133, distanza 0.6315789
+- **Leap Day** (anno 2016)
+    - LEAP (?), ID OpenCritic 14453, distanza 0.44444442
+    - Leap of Fate (?), ID OpenCritic 2537, distanza 0.7058823
+    - Hannah's Day (?), ID OpenCritic 17035, distanza 0.7777778
+- **Linea: Illuminazione interior** (anno 2023)
+    - Alone in the Dark: Illumination (?), ID OpenCritic 1385, distanza 0.73913044
+    - Illuminaria (?), ID OpenCritic 15728, distanza 0.75
+    - Linea: An Innerlight Game (?), ID OpenCritic 18741, distanza 0.82222223
+- **Logos Quiz** (anno 2012)
+    - Papa's Quiz (?), ID OpenCritic 11117, distanza 0.7222222
+    - Bright Side: Quiz (?), ID OpenCritic 17915, distanza 0.7826087
+    - DOGOS (?), ID OpenCritic 3195, distanza 0.78571427
+- **Mario Kart Tour** (anno 2019)
+    - Mario Kart World (?), ID OpenCritic 18333, distanza 0.5
+    - Mario Kart 8 (?), ID OpenCritic 1064, distanza 0.3888889
+    - Mario Party: Island Tour (?), ID OpenCritic 2404, distanza 0.57142854
 
-## Da controllare (anno diverso o più risultati) (15)
+## Da controllare (anno diverso o più risultati) (20)
 
 - **Borderlands** (anno 2009)
     - Borderlands 3 (2019), ID OpenCritic 7656, distanza 0.14285713
@@ -456,5 +484,15 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Guacamelee! 2 (2018), ID OpenCritic 6512, distanza 0.15384614
 - **Journey** (anno 2012)
     - Journey (2015), ID OpenCritic 1436, distanza 0
+- **LEGO Builder’s Journey** (anno 2019)
+    - Lego Builder's Journey (2021), ID OpenCritic 11574, distanza 0.19999999
+- **LOVE** (anno 2008)
+    - LOVE (2014), ID OpenCritic 7313, distanza 0
+- **LittleBigPlanet** (anno 2008)
+    - LittleBigPlanet 3 (2014), ID OpenCritic 162, distanza 0.111111104
+- **METAL SLUG 2** (anno 1998)
+    - Metal Slug X (2012), ID OpenCritic 4982, distanza 0.26666665
+- **METAL SLUG 3** (anno 2000)
+    - Metal Slug X (2012), ID OpenCritic 4982, distanza 0.26666665
 
-Riepilogo: voti trovati 69, abbinati senza voto 7, ancora da cercare 201. Richieste oggi: 41 (ricerche 24). Fermato: budget giornaliero esaurito.
+Riepilogo: voti trovati 80, abbinati senza voto 8, ancora da cercare 177. Richieste oggi: 41 (ricerche 24). Fermato: budget giornaliero esaurito.
