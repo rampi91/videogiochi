@@ -2,7 +2,7 @@
 
 Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i candidati, comunicalo a Claude con l'ID OpenCritic.
 
-## Nessun risultato (109)
+## Nessun risultato (123)
 
 - **2 Dreams** (anno 2014)
     - Dreams (?), ID OpenCritic 8786, distanza 0.22222221
@@ -440,8 +440,64 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Mario Kart World (?), ID OpenCritic 18333, distanza 0.5
     - Mario Kart 8 (?), ID OpenCritic 1064, distanza 0.3888889
     - Mario Party: Island Tour (?), ID OpenCritic 2404, distanza 0.57142854
+- **Mars: Mars** (anno 2016)
+    - Mars Base (?), ID OpenCritic 17457, distanza 0.5
+    - Mars or Die! (?), ID OpenCritic 6372, distanza 0.5833334
+    - Mars Horizon (?), ID OpenCritic 10556, distanza 0.6153846
+- **Mass Effect** (anno 2007)
+    - Fear Effect (?), ID OpenCritic 19737, distanza 0.58823526
+    - Mass Effect Andromeda (?), ID OpenCritic 1547, distanza 0.45454544
+    - Dead Effect 2 (?), ID OpenCritic 3792, distanza 0.6315789
+- **Mass Effect 2** (anno 2011)
+    - Dead Effect 2 (?), ID OpenCritic 3792, distanza 0.5263158
+    - Mass Effect Andromeda (?), ID OpenCritic 1547, distanza 0.5
+    - Fear Effect (?), ID OpenCritic 19737, distanza 0.6315789
+- **Mass Effect 3** (anno 2012)
+    - Mass Effect Andromeda (?), ID OpenCritic 1547, distanza 0.5
+    - Dead Effect 2 (?), ID OpenCritic 3792, distanza 0.6666666
+    - Fear Effect (?), ID OpenCritic 19737, distanza 0.6315789
+- **Midnight Scenes Episode 2** (anno 2018)
+    - Light Fairytale - Episode 2 (?), ID OpenCritic 13582, distanza 0.6666666
+    - Midnight 2 (?), ID OpenCritic 2741, distanza 0.5769231
+    - Midnight Swamp (?), ID OpenCritic 20790, distanza 0.67741936
+- **Midnight Scenes: A Safe Place** (anno 2024)
+    - Midnight Swamp (?), ID OpenCritic 20790, distanza 0.6969697
+    - Midnight Rogues (?), ID OpenCritic 21654, distanza 0.7058823
+    - Midnight Protocol (?), ID OpenCritic 12145, distanza 0.7222222
+- **Midnight Scenes: From the Woods** (anno 2023)
+    - Night in the Woods (?), ID OpenCritic 1685, distanza 0.6111111
+    - Marvel's Midnight Suns - The Hunger (?), ID OpenCritic 14490, distanza 0.71428573
+    - Midnight Swamp (?), ID OpenCritic 20790, distanza 0.7222222
+- **Midnight Scenes: The Highway** (anno 2017)
+    - Marvel's Midnight Suns - The Hunger (?), ID OpenCritic 14490, distanza 0.6590909
+    - Midnight Heist (?), ID OpenCritic 15737, distanza 0.6875
+    - The Midnight Sanctuary (?), ID OpenCritic 6686, distanza 0.6111111
+- **Midnight Scenes: The Nanny** (anno 2021)
+    - Marvel's Midnight Suns - The Hunger (?), ID OpenCritic 14490, distanza 0.6818182
+    - Midnight Swamp (?), ID OpenCritic 20790, distanza 0.67741936
+    - The Midnight Sanctuary (?), ID OpenCritic 6686, distanza 0.6
+- **Mindsweeper: Puzzle Adventure** (anno 2019)
+    - Piffle: A Cat Puzzle Adventure (?), ID OpenCritic 16133, distanza 0.56410253
+    - Mr. Pumpkin Adventure (?), ID OpenCritic 3525, distanza 0.6486486
+    - Puzzle Adventure Blockle (?), ID OpenCritic 4702, distanza 0.5277778
+- **Mondiali FIFA 2002** (anno 2002)
+    - FIFA 20 (?), ID OpenCritic 7399, distanza 0.65
+    - FIFA 22 (?), ID OpenCritic 11684, distanza 0.71428573
+    - FIFA 21 (?), ID OpenCritic 9817, distanza 0.71428573
+- **Monster Racer** (anno 2001)
+    - Monster Train (?), ID OpenCritic 9508, distanza 0.57894737
+    - Monster Prom (?), ID OpenCritic 5979, distanza 0.5555556
+    - Moto Racer 4 (?), ID OpenCritic 2878, distanza 0.5555556
+- **Mr. Square** (anno 2015)
+    - Squarena (?), ID OpenCritic 18742, distanza 0.53846157
+    - ZikSquare (?), ID OpenCritic 16224, distanza 0.6666666
+    - Death Squared (?), ID OpenCritic 3935, distanza 0.6666666
+- **NBA Jam** (anno 1993)
+    - Gun Jam (?), ID OpenCritic 14334, distanza 0.6666666
+    - NBA 2K22 (?), ID OpenCritic 11763, distanza 0.6923077
+    - NBA 2K17 (?), ID OpenCritic 3127, distanza 0.6923077
 
-## Da controllare (anno diverso o più risultati) (20)
+## Da controllare (anno diverso o più risultati) (24)
 
 - **Borderlands** (anno 2009)
     - Borderlands 3 (2019), ID OpenCritic 7656, distanza 0.14285713
@@ -494,5 +550,14 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Metal Slug X (2012), ID OpenCritic 4982, distanza 0.26666665
 - **METAL SLUG 3** (anno 2000)
     - Metal Slug X (2012), ID OpenCritic 4982, distanza 0.26666665
+- **Monument Valley** (anno 2014)
+    - Monument Valley 3 (2025), ID OpenCritic 19002, distanza 0.111111104
+- **Monument Valley 2** (anno 2017)
+    - Monument Valley 3 (2025), ID OpenCritic 19002, distanza 0.19999999
+- **Moto Racer** (anno 1997)
+    - Moto Racer 4 (2016), ID OpenCritic 2878, distanza 0.15384614
+- **NBA Live 98** (anno 1997)
+    - NBA Live 19 (2018), ID OpenCritic 6549, distanza 0.39999998
+    - NBA Live 18 (2017), ID OpenCritic 4839, distanza 0.39999998
 
-Riepilogo: voti trovati 80, abbinati senza voto 8, ancora da cercare 177. Richieste oggi: 41 (ricerche 24). Fermato: budget giornaliero esaurito.
+Riepilogo: voti trovati 86, abbinati senza voto 8, ancora da cercare 153. Richieste oggi: 35 (ricerche 24). Fermato: budget giornaliero esaurito.

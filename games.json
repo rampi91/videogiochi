@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:32:52+00:00",
+ "updated": "2026-12-23T11:27:36+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -427,11 +427,11 @@
      "Ensemble Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co55xo.jpg",
-    "rating": 86.05590911407647,
+    "rating": 86.05746416651463,
     "rating_count": 1037,
     "critic_rating": 80.0,
     "critic_count": 3,
-    "total_rating": 83.02795455703824
+    "total_rating": 83.02873208325732
    },
    "rows": [
     {
@@ -1383,7 +1383,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ssg.jpg",
     "rating": 84.32136492108725,
-    "rating_count": 200,
+    "rating_count": 199,
     "critic_rating": null,
     "critic_count": null,
     "total_rating": 84.32136492108725
@@ -5695,7 +5695,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co555l.jpg",
     "rating": 80.3890700894238,
-    "rating_count": 723,
+    "rating_count": 724,
     "critic_rating": 75.0,
     "critic_count": 1,
     "total_rating": 77.6945350447119
@@ -8145,11 +8145,11 @@
      "Capcom Planning Room 2"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co530k.jpg",
-    "rating": 78.62773127819624,
-    "rating_count": 174,
+    "rating": 78.6264648367716,
+    "rating_count": 175,
     "critic_rating": 60.0,
     "critic_count": 1,
-    "total_rating": 69.31386563909811
+    "total_rating": 69.31323241838581
    },
    "rows": [
     {
@@ -14416,11 +14416,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbd.jpg",
-    "rating": 89.54197511159069,
-    "rating_count": 6103,
+    "rating": 89.54197824247396,
+    "rating_count": 6104,
     "critic_rating": 88.13793103448276,
     "critic_count": 27,
-    "total_rating": 88.83995307303672
+    "total_rating": 88.83995463847836
    },
    "rows": [
     {
@@ -14522,11 +14522,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 95.76001501207388,
-    "rating_count": 437,
+    "rating": 95.75985853070301,
+    "rating_count": 438,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 96.21334083937028
+    "total_rating": 96.21326259868485
    },
    "rows": [
     {
@@ -14690,11 +14690,11 @@
      "Nomada Studio"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qv5.jpg",
-    "rating": 80.93732367539874,
-    "rating_count": 576,
+    "rating": 80.93428873557934,
+    "rating_count": 577,
     "critic_rating": 81.25,
     "critic_count": 12,
-    "total_rating": 81.09366183769937
+    "total_rating": 81.09214436778967
    },
    "rows": [
     {
@@ -15537,11 +15537,11 @@
      "Quantic Dream"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaajv.jpg",
-    "rating": 81.45523750749075,
-    "rating_count": 1145,
+    "rating": 81.39451235347366,
+    "rating_count": 1146,
     "critic_rating": 80.25,
     "critic_count": 10,
-    "total_rating": 80.85261875374538
+    "total_rating": 80.82225617673683
    },
    "rows": [
     {
@@ -17638,11 +17638,11 @@
      "Hazelight Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob22v.jpg",
-    "rating": 88.2472128228807,
+    "rating": 88.24661722285742,
     "rating_count": 1206,
     "critic_rating": 90.26666666666667,
     "critic_count": 15,
-    "total_rating": 89.25693974477369
+    "total_rating": 89.25664194476204
    },
    "rows": [
     {
@@ -20875,8 +20875,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 80,
+   "opencritic_id": 18021
   },
   {
    "title": "Mars: Mars",
@@ -20973,7 +20973,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r77.jpg",
     "rating": 87.08569322439735,
-    "rating_count": 2220,
+    "rating_count": 2219,
     "critic_rating": 89.6875,
     "critic_count": 16,
     "total_rating": 88.38659661219867
@@ -21771,8 +21771,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 78,
+   "opencritic_id": 13027
   },
   {
    "title": "Midnight Scenes: A Safe Place",
@@ -22236,8 +22236,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 74,
+   "opencritic_id": 11533
   },
   {
    "title": "MIO: Memories in Orbit",
@@ -22700,8 +22700,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 80,
+   "opencritic_id": 19002
   },
   {
    "title": "Moto Racer",
@@ -23132,8 +23132,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 82,
+   "opencritic_id": 1955
   },
   {
    "title": "Mutazione",
@@ -23202,8 +23202,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 76,
+   "opencritic_id": 8306
   },
   {
    "title": "My First Gran Turismo",
@@ -24854,7 +24854,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65ac.jpg",
     "rating": 89.52392336580922,
-    "rating_count": 905,
+    "rating_count": 904,
     "critic_rating": 84.71428571428571,
     "critic_count": 7,
     "total_rating": 87.11910454004746
@@ -27648,11 +27648,11 @@
      "Rockstar San Diego"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lcv.jpg",
-    "rating": 89.06144932911191,
-    "rating_count": 2610,
+    "rating": 89.06157687961665,
+    "rating_count": 2611,
     "critic_rating": 91.8,
     "critic_count": 8,
-    "total_rating": 90.43072466455595
+    "total_rating": 90.43078843980832
    },
    "rows": [
     {
@@ -32078,11 +32078,11 @@
      "Giant Squid"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xx2.jpg",
-    "rating": 76.46523293169682,
-    "rating_count": 41,
+    "rating": 76.46401177600048,
+    "rating_count": 42,
     "critic_rating": 84.0,
     "critic_count": 2,
-    "total_rating": 80.23261646584841
+    "total_rating": 80.23200588800023
    },
    "rows": [
     {
@@ -32910,11 +32910,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7f.jpg",
-    "rating": 92.7246785358634,
+    "rating": 92.72455238112776,
     "rating_count": 3673,
     "critic_rating": 91.53846153846153,
     "critic_count": 13,
-    "total_rating": 92.13157003716248
+    "total_rating": 92.13150695979465
    },
    "rows": [
     {

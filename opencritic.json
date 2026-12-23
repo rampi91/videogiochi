@@ -3328,5 +3328,406 @@
    }
   ],
   "checked": "2026-12-22T11:33:00+00:00"
+ },
+ "Mark of the Deep": {
+  "status": "ok",
+  "oc_id": 18021,
+  "name": "Mark of the Deep",
+  "year": 2025,
+  "score": 80,
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Mars: Mars": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 17457,
+    "name": "Mars Base",
+    "dist": 0.5
+   },
+   {
+    "oc_id": 6372,
+    "name": "Mars or Die!",
+    "dist": 0.5833334
+   },
+   {
+    "oc_id": 10556,
+    "name": "Mars Horizon",
+    "dist": 0.6153846
+   }
+  ],
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Mass Effect": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 19737,
+    "name": "Fear Effect",
+    "dist": 0.58823526
+   },
+   {
+    "oc_id": 1547,
+    "name": "Mass Effect Andromeda",
+    "dist": 0.45454544
+   },
+   {
+    "oc_id": 3792,
+    "name": "Dead Effect 2",
+    "dist": 0.6315789
+   }
+  ],
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Mass Effect 2": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 3792,
+    "name": "Dead Effect 2",
+    "dist": 0.5263158
+   },
+   {
+    "oc_id": 1547,
+    "name": "Mass Effect Andromeda",
+    "dist": 0.5
+   },
+   {
+    "oc_id": 19737,
+    "name": "Fear Effect",
+    "dist": 0.6315789
+   }
+  ],
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Mass Effect 3": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 1547,
+    "name": "Mass Effect Andromeda",
+    "dist": 0.5
+   },
+   {
+    "oc_id": 3792,
+    "name": "Dead Effect 2",
+    "dist": 0.6666666
+   },
+   {
+    "oc_id": 19737,
+    "name": "Fear Effect",
+    "dist": 0.6315789
+   }
+  ],
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Midnight Ghost Hunt": {
+  "status": "ok",
+  "oc_id": 13027,
+  "name": "Midnight Ghost Hunt",
+  "year": 2022,
+  "score": 78,
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Midnight Scenes Episode 2": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 13582,
+    "name": "Light Fairytale - Episode 2",
+    "dist": 0.6666666
+   },
+   {
+    "oc_id": 2741,
+    "name": "Midnight 2",
+    "dist": 0.5769231
+   },
+   {
+    "oc_id": 20790,
+    "name": "Midnight Swamp",
+    "dist": 0.67741936
+   }
+  ],
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Midnight Scenes: A Safe Place": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 20790,
+    "name": "Midnight Swamp",
+    "dist": 0.6969697
+   },
+   {
+    "oc_id": 21654,
+    "name": "Midnight Rogues",
+    "dist": 0.7058823
+   },
+   {
+    "oc_id": 12145,
+    "name": "Midnight Protocol",
+    "dist": 0.7222222
+   }
+  ],
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Midnight Scenes: From the Woods": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 1685,
+    "name": "Night in the Woods",
+    "dist": 0.6111111
+   },
+   {
+    "oc_id": 14490,
+    "name": "Marvel's Midnight Suns - The Hunger",
+    "dist": 0.71428573
+   },
+   {
+    "oc_id": 20790,
+    "name": "Midnight Swamp",
+    "dist": 0.7222222
+   }
+  ],
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Midnight Scenes: The Highway": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 14490,
+    "name": "Marvel's Midnight Suns - The Hunger",
+    "dist": 0.6590909
+   },
+   {
+    "oc_id": 15737,
+    "name": "Midnight Heist",
+    "dist": 0.6875
+   },
+   {
+    "oc_id": 6686,
+    "name": "The Midnight Sanctuary",
+    "dist": 0.6111111
+   }
+  ],
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Midnight Scenes: The Nanny": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 14490,
+    "name": "Marvel's Midnight Suns - The Hunger",
+    "dist": 0.6818182
+   },
+   {
+    "oc_id": 20790,
+    "name": "Midnight Swamp",
+    "dist": 0.67741936
+   },
+   {
+    "oc_id": 6686,
+    "name": "The Midnight Sanctuary",
+    "dist": 0.6
+   }
+  ],
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Mindsweeper: Puzzle Adventure": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 16133,
+    "name": "Piffle: A Cat Puzzle Adventure",
+    "dist": 0.56410253
+   },
+   {
+    "oc_id": 3525,
+    "name": "Mr. Pumpkin Adventure",
+    "dist": 0.6486486
+   },
+   {
+    "oc_id": 4702,
+    "name": "Puzzle Adventure Blockle",
+    "dist": 0.5277778
+   }
+  ],
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Minute Of Islands": {
+  "status": "ok",
+  "oc_id": 11533,
+  "name": "Minute of Islands",
+  "year": 2021,
+  "score": 74,
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Mondiali FIFA 2002": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 7399,
+    "name": "FIFA 20",
+    "dist": 0.65
+   },
+   {
+    "oc_id": 11684,
+    "name": "FIFA 22",
+    "dist": 0.71428573
+   },
+   {
+    "oc_id": 9817,
+    "name": "FIFA 21",
+    "dist": 0.71428573
+   }
+  ],
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Monster Racer": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 9508,
+    "name": "Monster Train",
+    "dist": 0.57894737
+   },
+   {
+    "oc_id": 5979,
+    "name": "Monster Prom",
+    "dist": 0.5555556
+   },
+   {
+    "oc_id": 2878,
+    "name": "Moto Racer 4",
+    "dist": 0.5555556
+   }
+  ],
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Monument Valley": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 19002,
+    "name": "Monument Valley 3",
+    "year": 2025,
+    "dist": 0.111111104,
+    "score": 80
+   }
+  ],
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Monument Valley 2": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 19002,
+    "name": "Monument Valley 3",
+    "year": 2025,
+    "dist": 0.19999999,
+    "score": 80
+   }
+  ],
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Monument Valley 3": {
+  "status": "ok",
+  "oc_id": 19002,
+  "name": "Monument Valley 3",
+  "year": 2025,
+  "score": 80,
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Moto Racer": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 2878,
+    "name": "Moto Racer 4",
+    "year": 2016,
+    "dist": 0.15384614,
+    "score": 53
+   }
+  ],
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Mr. Square": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 18742,
+    "name": "Squarena",
+    "dist": 0.53846157
+   },
+   {
+    "oc_id": 16224,
+    "name": "ZikSquare",
+    "dist": 0.6666666
+   },
+   {
+    "oc_id": 3935,
+    "name": "Death Squared",
+    "dist": 0.6666666
+   }
+  ],
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Mushroom 11": {
+  "status": "ok",
+  "oc_id": 1955,
+  "name": "Mushroom 11",
+  "year": 2015,
+  "score": 82,
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "Mutazione": {
+  "status": "ok",
+  "oc_id": 8306,
+  "name": "Mutazione",
+  "year": 2019,
+  "score": 76,
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "NBA Jam": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 14334,
+    "name": "Gun Jam",
+    "dist": 0.6666666
+   },
+   {
+    "oc_id": 11763,
+    "name": "NBA 2K22",
+    "dist": 0.6923077
+   },
+   {
+    "oc_id": 3127,
+    "name": "NBA 2K17",
+    "dist": 0.6923077
+   }
+  ],
+  "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "NBA Live 98": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 6549,
+    "name": "NBA Live 19",
+    "year": 2018,
+    "dist": 0.39999998,
+    "score": 73
+   },
+   {
+    "oc_id": 4839,
+    "name": "NBA Live 18",
+    "year": 2017,
+    "dist": 0.39999998,
+    "score": 73
+   }
+  ],
+  "checked": "2026-12-23T11:27:43+00:00"
  }
 }
