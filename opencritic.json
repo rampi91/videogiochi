@@ -3729,5 +3729,368 @@
    }
   ],
   "checked": "2026-12-23T11:27:43+00:00"
+ },
+ "NODE": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 3153,
+    "name": "Anode",
+    "dist": 0.625
+   },
+   {
+    "oc_id": 5230,
+    "name": "Ode",
+    "dist": 0.71428573
+   },
+   {
+    "oc_id": 6235,
+    "name": "Pode",
+    "dist": 0.75
+   }
+  ],
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "Never Alone (Kisima Ingitchuna)": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 160,
+    "name": "Never Alone",
+    "dist": 0.6
+   },
+   {
+    "oc_id": 21668,
+    "name": "Never Be Alone",
+    "dist": 0.6363636
+   },
+   {
+    "oc_id": 9019,
+    "name": "Never Not Shooting",
+    "dist": 0.8292683
+   }
+  ],
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "No Man’s Sky": {
+  "status": "ok",
+  "oc_id": 2393,
+  "name": "No Man's Sky",
+  "year": 2016,
+  "score": 71,
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "Nobody Wants to Die": {
+  "status": "ok",
+  "oc_id": 17004,
+  "name": "Nobody Wants to Die",
+  "year": 2024,
+  "score": 77,
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "Nomi Cose Città": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 16095,
+    "name": "Cosmic Collapse",
+    "dist": 0.84000003
+   },
+   {
+    "oc_id": 19811,
+    "name": "Copa City",
+    "dist": 0.8
+   },
+   {
+    "oc_id": 10298,
+    "name": "Noita",
+    "dist": 0.8333333
+   }
+  ],
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "Occupy White Walls": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 13315,
+    "name": "Occupy White Walls",
+    "year": 2018,
+    "dist": 0,
+    "score": null
+   }
+  ],
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "Oddworld: Abe’s Exoddus": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 13303,
+    "name": "Oddworld: Abe's Oddysee",
+    "dist": 0.5862069
+   },
+   {
+    "oc_id": 9437,
+    "name": "Oddworld: Munch's Oddysee",
+    "dist": 0.7352941
+   },
+   {
+    "oc_id": 235,
+    "name": "Oddworld: Abe's Oddysee - New 'n' Tasty",
+    "dist": 0.7
+   }
+  ],
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "Oddworld: Abe’s Oddysee": {
+  "status": "ok",
+  "oc_id": 13303,
+  "name": "Oddworld: Abe's Oddysee",
+  "year": 1997,
+  "score": null,
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "Old Man’s Journey": {
+  "status": "ok",
+  "oc_id": 4363,
+  "name": "Old Man's Journey",
+  "year": 2017,
+  "score": 73,
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "Once Human": {
+  "status": "ok",
+  "oc_id": 16998,
+  "name": "Once Human",
+  "year": 2024,
+  "score": 74,
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "Once Upon a Tower": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 13997,
+    "name": "Once Upon a Jester...",
+    "dist": 0.4583333
+   },
+   {
+    "oc_id": 19027,
+    "name": "Once Upon a Katamari",
+    "dist": 0.5555556
+   },
+   {
+    "oc_id": 18438,
+    "name": "Once Upon A Puppet",
+    "dist": 0.52
+   }
+  ],
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "Only If": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 15175,
+    "name": "Only Up!",
+    "dist": 0.5454545
+   },
+   {
+    "oc_id": 20994,
+    "name": "Only Up Rush",
+    "dist": 0.6875
+   },
+   {
+    "oc_id": 1937,
+    "name": "Read Only Memories",
+    "dist": 0.77272725
+   }
+  ],
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "Only One": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 17986,
+    "name": "It's Only Money",
+    "dist": 0.64705884
+   },
+   {
+    "oc_id": 15175,
+    "name": "Only Up!",
+    "dist": 0.5
+   },
+   {
+    "oc_id": 12347,
+    "name": "Exo One",
+    "dist": 0.6363636
+   }
+  ],
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "Out of Line": {
+  "status": "ok",
+  "oc_id": 11584,
+  "name": "Out of Line",
+  "year": 2021,
+  "score": 69,
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "Overland": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 8269,
+    "name": "Overland",
+    "year": 2016,
+    "dist": 0,
+    "score": 71
+   }
+  ],
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "Oxenfree": {
+  "status": "ok",
+  "oc_id": 2142,
+  "name": "Oxenfree",
+  "year": 2015,
+  "score": 81,
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "PAKO - Car Chase Simulator": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 3889,
+    "name": "PAKO Car Chase Simulator",
+    "year": 2017,
+    "dist": 0,
+    "score": null
+   }
+  ],
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "PAKO 2": {
+  "status": "ok",
+  "oc_id": 5243,
+  "name": "PAKO 2",
+  "year": 2017,
+  "score": null,
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "PAKO 3": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 5243,
+    "name": "PAKO 2",
+    "dist": 0.44444442
+   },
+   {
+    "oc_id": 14669,
+    "name": "P.3",
+    "dist": 0.625
+   },
+   {
+    "oc_id": 21574,
+    "name": "Pao Pao",
+    "dist": 0.7777778
+   }
+  ],
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "PAKO 4": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 5243,
+    "name": "PAKO 2",
+    "dist": 0.44444442
+   },
+   {
+    "oc_id": 21574,
+    "name": "Pao Pao",
+    "dist": 0.7777778
+   },
+   {
+    "oc_id": 14514,
+    "name": "Pikmin 4",
+    "dist": 0.7692308
+   }
+  ],
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "PAKO Forever": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 3536,
+    "name": "Halloween Forever",
+    "dist": 0.6521739
+   },
+   {
+    "oc_id": 13540,
+    "name": "Neodori Forever",
+    "dist": 0.61904764
+   },
+   {
+    "oc_id": 17531,
+    "name": "Vendetta Forever",
+    "dist": 0.6363636
+   }
+  ],
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "PAKO Lite": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 5243,
+    "name": "PAKO 2",
+    "dist": 0.5833334
+   },
+   {
+    "oc_id": 13523,
+    "name": "LootLite",
+    "dist": 0.73333335
+   },
+   {
+    "oc_id": 2098,
+    "name": "Pool Nation FX - Lite",
+    "dist": 0.75
+   }
+  ],
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "PRAGMATA": {
+  "status": "ok",
+  "oc_id": 19920,
+  "name": "Pragmata",
+  "year": 2026,
+  "score": 87,
+  "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "PUSH & POP": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 9829,
+    "name": "Paws and Soul",
+    "dist": 0.7619048
+   },
+   {
+    "oc_id": 15747,
+    "name": "Poems and Codes",
+    "dist": 0.72727275
+   },
+   {
+    "oc_id": 9584,
+    "name": "Push the Box",
+    "dist": 0.75
+   }
+  ],
+  "checked": "2026-12-24T11:27:29+00:00"
  }
 }

@@ -2,7 +2,7 @@
 
 Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i candidati, comunicalo a Claude con l'ID OpenCritic.
 
-## Nessun risultato (123)
+## Nessun risultato (135)
 
 - **2 Dreams** (anno 2014)
     - Dreams (?), ID OpenCritic 8786, distanza 0.22222221
@@ -496,8 +496,56 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Gun Jam (?), ID OpenCritic 14334, distanza 0.6666666
     - NBA 2K22 (?), ID OpenCritic 11763, distanza 0.6923077
     - NBA 2K17 (?), ID OpenCritic 3127, distanza 0.6923077
+- **NODE** (anno 2025)
+    - Anode (?), ID OpenCritic 3153, distanza 0.625
+    - Ode (?), ID OpenCritic 5230, distanza 0.71428573
+    - Pode (?), ID OpenCritic 6235, distanza 0.75
+- **Never Alone (Kisima Ingitchuna)** (anno 2014)
+    - Never Alone (?), ID OpenCritic 160, distanza 0.6
+    - Never Be Alone (?), ID OpenCritic 21668, distanza 0.6363636
+    - Never Not Shooting (?), ID OpenCritic 9019, distanza 0.8292683
+- **Nomi Cose Città** (anno 2014)
+    - Cosmic Collapse (?), ID OpenCritic 16095, distanza 0.84000003
+    - Copa City (?), ID OpenCritic 19811, distanza 0.8
+    - Noita (?), ID OpenCritic 10298, distanza 0.8333333
+- **Oddworld: Abe’s Exoddus** (anno 1998)
+    - Oddworld: Abe's Oddysee (?), ID OpenCritic 13303, distanza 0.5862069
+    - Oddworld: Munch's Oddysee (?), ID OpenCritic 9437, distanza 0.7352941
+    - Oddworld: Abe's Oddysee - New 'n' Tasty (?), ID OpenCritic 235, distanza 0.7
+- **Once Upon a Tower** (anno 2017)
+    - Once Upon a Jester... (?), ID OpenCritic 13997, distanza 0.4583333
+    - Once Upon a Katamari (?), ID OpenCritic 19027, distanza 0.5555556
+    - Once Upon A Puppet (?), ID OpenCritic 18438, distanza 0.52
+- **Only If** (anno 2014)
+    - Only Up! (?), ID OpenCritic 15175, distanza 0.5454545
+    - Only Up Rush (?), ID OpenCritic 20994, distanza 0.6875
+    - Read Only Memories (?), ID OpenCritic 1937, distanza 0.77272725
+- **Only One** (anno 2013)
+    - It's Only Money (?), ID OpenCritic 17986, distanza 0.64705884
+    - Only Up! (?), ID OpenCritic 15175, distanza 0.5
+    - Exo One (?), ID OpenCritic 12347, distanza 0.6363636
+- **PAKO 3** (anno 2021)
+    - PAKO 2 (?), ID OpenCritic 5243, distanza 0.44444442
+    - P.3 (?), ID OpenCritic 14669, distanza 0.625
+    - Pao Pao (?), ID OpenCritic 21574, distanza 0.7777778
+- **PAKO 4** (anno 2025)
+    - PAKO 2 (?), ID OpenCritic 5243, distanza 0.44444442
+    - Pao Pao (?), ID OpenCritic 21574, distanza 0.7777778
+    - Pikmin 4 (?), ID OpenCritic 14514, distanza 0.7692308
+- **PAKO Forever** (anno 2018)
+    - Halloween Forever (?), ID OpenCritic 3536, distanza 0.6521739
+    - Neodori Forever (?), ID OpenCritic 13540, distanza 0.61904764
+    - Vendetta Forever (?), ID OpenCritic 17531, distanza 0.6363636
+- **PAKO Lite** (anno 2015)
+    - PAKO 2 (?), ID OpenCritic 5243, distanza 0.5833334
+    - LootLite (?), ID OpenCritic 13523, distanza 0.73333335
+    - Pool Nation FX - Lite (?), ID OpenCritic 2098, distanza 0.75
+- **PUSH & POP** (anno 2017)
+    - Paws and Soul (?), ID OpenCritic 9829, distanza 0.7619048
+    - Poems and Codes (?), ID OpenCritic 15747, distanza 0.72727275
+    - Push the Box (?), ID OpenCritic 9584, distanza 0.75
 
-## Da controllare (anno diverso o più risultati) (24)
+## Da controllare (anno diverso o più risultati) (27)
 
 - **Borderlands** (anno 2009)
     - Borderlands 3 (2019), ID OpenCritic 7656, distanza 0.14285713
@@ -559,5 +607,11 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
 - **NBA Live 98** (anno 1997)
     - NBA Live 19 (2018), ID OpenCritic 6549, distanza 0.39999998
     - NBA Live 18 (2017), ID OpenCritic 4839, distanza 0.39999998
+- **Occupy White Walls** (anno 2022)
+    - Occupy White Walls (2018), ID OpenCritic 13315, distanza 0
+- **Overland** (anno 2019)
+    - Overland (2016), ID OpenCritic 8269, distanza 0
+- **PAKO - Car Chase Simulator** (anno 2014)
+    - PAKO Car Chase Simulator (2017), ID OpenCritic 3889, distanza 0
 
-Riepilogo: voti trovati 86, abbinati senza voto 8, ancora da cercare 153. Richieste oggi: 35 (ricerche 24). Fermato: budget giornaliero esaurito.
+Riepilogo: voti trovati 93, abbinati senza voto 10, ancora da cercare 129. Richieste oggi: 36 (ricerche 24). Fermato: budget giornaliero esaurito.

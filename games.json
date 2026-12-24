@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:27:36+00:00",
+ "updated": "2026-12-24T11:27:21+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -204,10 +204,10 @@
      ],
      "Durata": null,
      "Proprietà": "In possesso",
-     "Fine dello sconto": "2026-08-13",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
-     "Sconto": 65,
+     "Sconto": 75,
      "Selezione": null,
      "Prezzo di listino": 20,
      "Supporto": [
@@ -224,7 +224,7 @@
      "Edizione": [
       "Standard"
      ],
-     "Prezzo scontato": 7,
+     "Prezzo scontato": 5,
      "Più versioni": false,
      "Agenda": null,
      "Trailer": null,
@@ -374,7 +374,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 80,
@@ -506,7 +506,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 85,
@@ -1469,7 +1469,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-10-22",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 50,
@@ -1501,7 +1501,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-01",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 50,
@@ -1724,11 +1724,11 @@
      "Massive Entertainment"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9oe3.jpg",
-    "rating": 73.12775252397242,
-    "rating_count": 61,
+    "rating": 73.1383193514568,
+    "rating_count": 62,
     "critic_rating": 73.33333333333333,
     "critic_count": 6,
-    "total_rating": 73.23054292865288
+    "total_rating": 73.23582634239506
    },
    "rows": [
     {
@@ -1737,7 +1737,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-01",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 50,
@@ -2009,7 +2009,7 @@
      ],
      "Durata": null,
      "Proprietà": "In possesso",
-     "Fine dello sconto": "2026-10-22",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 80,
@@ -2557,11 +2557,11 @@
      "Quantic Dream"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8r4w.jpg",
-    "rating": 72.77187177852458,
+    "rating": 72.77145266708288,
     "rating_count": 784,
     "critic_rating": 66.33333333333333,
     "critic_count": 15,
-    "total_rating": 69.55260255592896
+    "total_rating": 69.5523930002081
    },
    "rows": [
     {
@@ -2691,7 +2691,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mli.jpg",
     "rating": 86.70892352409948,
-    "rating_count": 3264,
+    "rating_count": 3265,
     "critic_rating": 92.625,
     "critic_count": 8,
     "total_rating": 89.66696176204974
@@ -2763,11 +2763,11 @@
      "2K Marin"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mlj.jpg",
-    "rating": 80.87775112184625,
-    "rating_count": 1125,
+    "rating": 80.87988769442433,
+    "rating_count": 1126,
     "critic_rating": 87.0,
     "critic_count": 6,
-    "total_rating": 83.93887556092312
+    "total_rating": 83.93994384721216
    },
    "rows": [
     {
@@ -4836,7 +4836,7 @@
      ],
      "Durata": null,
      "Proprietà": "In possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 75,
@@ -5286,7 +5286,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 60,
@@ -5529,7 +5529,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc64f.jpg",
     "rating": 85.16651602356164,
-    "rating_count": 54,
+    "rating_count": 55,
     "critic_rating": 88.2,
     "critic_count": 5,
     "total_rating": 86.68325801178082
@@ -5573,7 +5573,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-01",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 20,
@@ -6665,10 +6665,10 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-05",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
-     "Sconto": 72,
+     "Sconto": 48,
      "Selezione": null,
      "Prezzo di listino": 25,
      "Supporto": [
@@ -6686,7 +6686,7 @@
      "Edizione": [
       "Standard"
      ],
-     "Prezzo scontato": 7,
+     "Prezzo scontato": 13,
      "Più versioni": false,
      "Agenda": null,
      "Trailer": null,
@@ -8259,10 +8259,10 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-05",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
-     "Sconto": 31.666666666667,
+     "Sconto": 40,
      "Selezione": null,
      "Prezzo di listino": 60,
      "Supporto": [
@@ -8279,7 +8279,7 @@
      "Edizione": [
       "Digital Deluxe"
      ],
-     "Prezzo scontato": 41,
+     "Prezzo scontato": 36,
      "Più versioni": true,
      "Agenda": null,
      "Trailer": null,
@@ -9374,7 +9374,7 @@
      ],
      "Durata": 14,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-08-27",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 60,
@@ -9569,7 +9569,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-05",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 75,
@@ -12286,10 +12286,10 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-01",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
-     "Sconto": 82.5,
+     "Sconto": 85,
      "Selezione": null,
      "Prezzo di listino": 80,
      "Supporto": [
@@ -12306,7 +12306,7 @@
      "Edizione": [
       "Digital Deluxe"
      ],
-     "Prezzo scontato": 14,
+     "Prezzo scontato": 12,
      "Più versioni": true,
      "Agenda": null,
      "Trailer": null,
@@ -12420,7 +12420,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 80,
@@ -12487,7 +12487,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-01",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 80,
@@ -12519,7 +12519,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 80,
@@ -12553,7 +12553,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-01",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 80,
@@ -12690,7 +12690,7 @@
      ],
      "Durata": null,
      "Proprietà": "In possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 80,
@@ -13815,7 +13815,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-05",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 64.285714285714,
@@ -14358,7 +14358,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-01",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 66.666666666667,
@@ -14522,11 +14522,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 95.75985853070301,
-    "rating_count": 438,
+    "rating": 95.76632295148663,
+    "rating_count": 444,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 96.21326259868485
+    "total_rating": 96.21649480907665
    },
    "rows": [
     {
@@ -14703,7 +14703,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-05",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 73.333333333333,
@@ -14736,7 +14736,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-05",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 70.588235294118,
@@ -15487,7 +15487,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 60,
@@ -16362,10 +16362,10 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": null,
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
-     "Sconto": 0,
+     "Sconto": 40,
      "Selezione": null,
      "Prezzo di listino": 50,
      "Supporto": [
@@ -16382,7 +16382,7 @@
      "Edizione": [
       "Standard"
      ],
-     "Prezzo scontato": 50,
+     "Prezzo scontato": 30,
      "Più versioni": true,
      "Agenda": null,
      "Trailer": null,
@@ -16394,10 +16394,10 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-05",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
-     "Sconto": 55,
+     "Sconto": 33.333333333333,
      "Selezione": null,
      "Prezzo di listino": 60,
      "Supporto": [
@@ -16415,7 +16415,7 @@
      "Edizione": [
       "Standard"
      ],
-     "Prezzo scontato": 27,
+     "Prezzo scontato": 40,
      "Più versioni": true,
      "Agenda": null,
      "Trailer": null,
@@ -16667,12 +16667,12 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": null,
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
-     "Sconto": 0,
+     "Sconto": 75,
      "Selezione": null,
-     "Prezzo di listino": 19,
+     "Prezzo di listino": 20,
      "Supporto": [
       "Digitale"
      ],
@@ -16687,7 +16687,7 @@
      "Edizione": [
       "Standard"
      ],
-     "Prezzo scontato": 19,
+     "Prezzo scontato": 5,
      "Più versioni": false,
      "Agenda": null,
      "Trailer": null,
@@ -17160,11 +17160,11 @@
      "Playdead"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2fca.jpg",
-    "rating": 85.67622932738124,
-    "rating_count": 1658,
+    "rating": 85.67599337440564,
+    "rating_count": 1660,
     "critic_rating": 92.48717948717949,
     "critic_count": 39,
-    "total_rating": 89.08170440728037
+    "total_rating": 89.08158643079256
    },
    "rows": [
     {
@@ -19511,10 +19511,10 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-05",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
-     "Sconto": 38.461538461538,
+     "Sconto": 46.153846153846,
      "Selezione": null,
      "Prezzo di listino": 13,
      "Supporto": [
@@ -19532,7 +19532,7 @@
      "Edizione": [
       "Standard"
      ],
-     "Prezzo scontato": 8,
+     "Prezzo scontato": 7,
      "Più versioni": false,
      "Agenda": null,
      "Trailer": null,
@@ -19704,11 +19704,11 @@
      "Playdead"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qrs.jpg",
-    "rating": 80.93862994670869,
-    "rating_count": 1637,
+    "rating": 80.93860985308521,
+    "rating_count": 1638,
     "critic_rating": 84.0,
     "critic_count": 10,
-    "total_rating": 82.46931497335434
+    "total_rating": 82.4693049265426
    },
    "rows": [
     {
@@ -20027,7 +20027,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 70,
@@ -20082,11 +20082,11 @@
      "Tarsier Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa17l.jpg",
-    "rating": 81.82900495952475,
-    "rating_count": 341,
+    "rating": 81.82963599118217,
+    "rating_count": 342,
     "critic_rating": 82.23076923076923,
     "critic_count": 13,
-    "total_rating": 82.02988709514699
+    "total_rating": 82.03020261097569
    },
    "rows": [
     {
@@ -20095,7 +20095,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 70,
@@ -20233,7 +20233,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-05",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 50,
@@ -20501,7 +20501,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 50,
@@ -20985,7 +20985,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-10-22",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 40,
@@ -21259,7 +21259,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 50,
@@ -21316,11 +21316,11 @@
      "BioWare Edmonton"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1x7o.jpg",
-    "rating": 86.1582882968669,
-    "rating_count": 2573,
+    "rating": 86.15856632747067,
+    "rating_count": 2574,
     "critic_rating": 88.5,
     "critic_count": 4,
-    "total_rating": 87.32914414843344
+    "total_rating": 87.32928316373534
    },
    "rows": [
     {
@@ -21385,7 +21385,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20ac.jpg",
     "rating": 91.1920283133824,
-    "rating_count": 2810,
+    "rating_count": 2811,
     "critic_rating": 95.6,
     "critic_count": 9,
     "total_rating": 93.3960141566912
@@ -21453,7 +21453,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1x7q.jpg",
     "rating": 85.2277140009363,
-    "rating_count": 1864,
+    "rating_count": 1865,
     "critic_rating": 90.8125,
     "critic_count": 14,
     "total_rating": 88.02010700046816
@@ -22275,10 +22275,10 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-01",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
-     "Sconto": 30,
+     "Sconto": 35,
      "Selezione": null,
      "Prezzo di listino": 20,
      "Supporto": [
@@ -22295,7 +22295,7 @@
      "Edizione": [
       "Standard"
      ],
-     "Prezzo scontato": 14,
+     "Prezzo scontato": 13,
      "Più versioni": false,
      "Agenda": null,
      "Trailer": null,
@@ -22341,10 +22341,10 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
-     "Sconto": 21.052631578947,
+     "Sconto": 31.578947368421,
      "Selezione": null,
      "Prezzo di listino": 19,
      "Supporto": [
@@ -22361,7 +22361,7 @@
      "Edizione": [
       "Standard"
      ],
-     "Prezzo scontato": 15,
+     "Prezzo scontato": 13,
      "Più versioni": false,
      "Agenda": null,
      "Trailer": null,
@@ -22881,10 +22881,10 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": null,
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
-     "Sconto": 0,
+     "Sconto": 78.787878787879,
      "Selezione": null,
      "Prezzo di listino": 33,
      "Supporto": [
@@ -22902,7 +22902,7 @@
      "Edizione": [
       "Deluxe"
      ],
-     "Prezzo scontato": 33,
+     "Prezzo scontato": 7,
      "Più versioni": true,
      "Agenda": null,
      "Trailer": null,
@@ -23447,7 +23447,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-05",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 40.909090909091,
@@ -23854,8 +23854,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 71,
+   "opencritic_id": 2393
   },
   {
    "title": "Nobody Wants to Die",
@@ -23893,7 +23893,7 @@
      ],
      "Durata": null,
      "Proprietà": "In possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 80,
@@ -23954,8 +23954,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 77,
+   "opencritic_id": 17004
   },
   {
    "title": "NODE",
@@ -24116,7 +24116,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-05",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 80,
@@ -24348,7 +24348,7 @@
     }
    ],
    "critica": null,
-   "opencritic_id": null
+   "opencritic_id": 13303
   },
   {
    "title": "Old Man’s Journey",
@@ -24417,8 +24417,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 73,
+   "opencritic_id": 4363
   },
   {
    "title": "Once Human",
@@ -24490,8 +24490,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 74,
+   "opencritic_id": 16998
   },
   {
    "title": "Once Upon a Tower",
@@ -24825,8 +24825,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 69,
+   "opencritic_id": 11584
   },
   {
    "title": "Outer Wilds",
@@ -24866,10 +24866,10 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-07-30",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
-     "Sconto": 40,
+     "Sconto": 48,
      "Selezione": null,
      "Prezzo di listino": 25,
      "Supporto": [
@@ -24887,7 +24887,7 @@
      "Edizione": [
       "Standard"
      ],
-     "Prezzo scontato": 15,
+     "Prezzo scontato": 13,
      "Più versioni": false,
      "Agenda": null,
      "Trailer": null,
@@ -25034,8 +25034,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 81,
+   "opencritic_id": 2142
   },
   {
    "title": "Oxenfree II: Lost Signals",
@@ -25241,7 +25241,7 @@
     }
    ],
    "critica": null,
-   "opencritic_id": null
+   "opencritic_id": 5243
   },
   {
    "title": "PAKO 3",
@@ -26568,10 +26568,10 @@
      ],
      "Durata": 15.5,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-05",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
-     "Sconto": 20,
+     "Sconto": 33.333333333333,
      "Selezione": null,
      "Prezzo di listino": 60,
      "Supporto": [
@@ -26588,7 +26588,7 @@
      "Edizione": [
       "Standard"
      ],
-     "Prezzo scontato": 48,
+     "Prezzo scontato": 40,
      "Più versioni": true,
      "Agenda": null,
      "Trailer": null,
@@ -26629,8 +26629,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 87,
+   "opencritic_id": 19920
   },
   {
    "title": "Pretentious Game",
@@ -26721,11 +26721,11 @@
      "Arkane Austin"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9aoh.jpg",
-    "rating": 80.54930660321244,
-    "rating_count": 704,
+    "rating": 80.5490974311686,
+    "rating_count": 705,
     "critic_rating": 75.8125,
     "critic_count": 16,
-    "total_rating": 78.18090330160622
+    "total_rating": 78.1807987155843
    },
    "rows": [
     {
@@ -26995,7 +26995,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lli.jpg",
     "rating": 83.88134557904337,
-    "rating_count": 141,
+    "rating_count": 142,
     "critic_rating": 87.42857142857143,
     "critic_count": 7,
     "total_rating": 85.65495850380739
@@ -27649,7 +27649,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lcv.jpg",
     "rating": 89.06157687961665,
-    "rating_count": 2611,
+    "rating_count": 2612,
     "critic_rating": 91.8,
     "critic_count": 8,
     "total_rating": 90.43078843980832
@@ -27718,11 +27718,11 @@
      "Rockstar Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
-    "rating": 93.3227475661867,
-    "rating_count": 3995,
+    "rating": 93.3226736584468,
+    "rating_count": 3997,
     "critic_rating": 94.05882352941177,
     "critic_count": 17,
-    "total_rating": 93.69078554779924
+    "total_rating": 93.69074859392929
    },
    "rows": [
     {
@@ -28589,7 +28589,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 75,
@@ -28863,10 +28863,10 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-10-22",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
-     "Sconto": 68,
+     "Sconto": 72,
      "Selezione": null,
      "Prezzo di listino": 25,
      "Supporto": [
@@ -28883,7 +28883,7 @@
      "Edizione": [
       "Standard"
      ],
-     "Prezzo scontato": 8,
+     "Prezzo scontato": 7,
      "Più versioni": false,
      "Agenda": null,
      "Trailer": null,
@@ -28965,7 +28965,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 65.714285714286,
@@ -29502,11 +29502,11 @@
      "Crystal Dynamics"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vcn.jpg",
-    "rating": 77.51980910441293,
-    "rating_count": 703,
+    "rating": 77.51992001868527,
+    "rating_count": 704,
     "critic_rating": 80.0,
     "critic_count": 17,
-    "total_rating": 78.75990455220646
+    "total_rating": 78.75996000934263
    },
    "rows": [
     {
@@ -30652,7 +30652,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-01",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 50,
@@ -31886,7 +31886,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 68,
@@ -32091,10 +32091,10 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-05",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
-     "Sconto": 28,
+     "Sconto": 40,
      "Selezione": null,
      "Prezzo di listino": 25,
      "Supporto": [
@@ -32111,7 +32111,7 @@
      "Edizione": [
       "Standard"
      ],
-     "Prezzo scontato": 18,
+     "Prezzo scontato": 15,
      "Più versioni": false,
      "Agenda": null,
      "Trailer": null,
@@ -32911,7 +32911,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7f.jpg",
     "rating": 92.72455238112776,
-    "rating_count": 3673,
+    "rating_count": 3674,
     "critic_rating": 91.53846153846153,
     "critic_count": 13,
     "total_rating": 92.13150695979465
@@ -33059,7 +33059,7 @@
      ],
      "Durata": null,
      "Proprietà": "In possesso",
-     "Fine dello sconto": "2026-09-10",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 44.444444444444,
@@ -33635,10 +33635,10 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-10-22",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
-     "Sconto": 53.333333333333,
+     "Sconto": 60,
      "Selezione": null,
      "Prezzo di listino": 30,
      "Supporto": [
@@ -33655,7 +33655,7 @@
      "Edizione": [
       "Standard"
      ],
-     "Prezzo scontato": 14,
+     "Prezzo scontato": 12,
      "Più versioni": false,
      "Agenda": null,
      "Trailer": null,
@@ -35591,7 +35591,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 68,
@@ -36001,7 +36001,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 60,
@@ -36128,11 +36128,11 @@
      "Sad Owl Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaev1.jpg",
-    "rating": 78.85323622621219,
-    "rating_count": 113,
+    "rating": 78.85487231654729,
+    "rating_count": 114,
     "critic_rating": 89.0,
     "critic_count": 3,
-    "total_rating": 83.92661811310609
+    "total_rating": 83.92743615827365
    },
    "rows": [
     {
@@ -36141,10 +36141,10 @@
      ],
      "Durata": 5,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-11-21",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
-     "Sconto": 68,
+     "Sconto": 72,
      "Selezione": null,
      "Prezzo di listino": 25,
      "Supporto": [
@@ -36160,7 +36160,7 @@
      "Completamento": "Da iniziare",
      "Ricerca": null,
      "Edizione": [],
-     "Prezzo scontato": 8,
+     "Prezzo scontato": 7,
      "Più versioni": false,
      "Agenda": null,
      "Trailer": null,
@@ -36554,7 +36554,7 @@
      ],
      "Durata": null,
      "Proprietà": "Non in possesso",
-     "Fine dello sconto": "2026-12-01",
+     "Fine dello sconto": "2027-01-09",
      "Copertina": null,
      "Critica": null,
      "Sconto": 47.058823529412,
