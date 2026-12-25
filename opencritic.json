@@ -4092,5 +4092,370 @@
    }
   ],
   "checked": "2026-12-24T11:27:29+00:00"
+ },
+ "Pako Highway": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 12269,
+    "name": "Retro Highway",
+    "dist": 0.57894737
+   },
+   {
+    "oc_id": 19849,
+    "name": "Galaxy Highways",
+    "dist": 0.6818182
+   },
+   {
+    "oc_id": 7574,
+    "name": "Pathway",
+    "dist": 0.6875
+   }
+  ],
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Palia": {
+  "status": "ok",
+  "oc_id": 16005,
+  "name": "Palia",
+  "year": 2023,
+  "score": 78,
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Pathfinder: Kingmaker": {
+  "status": "ok",
+  "oc_id": 6698,
+  "name": "Pathfinder: Kingmaker",
+  "year": 2018,
+  "score": 72,
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Pathway": {
+  "status": "ok",
+  "oc_id": 7574,
+  "name": "Pathway",
+  "year": 2019,
+  "score": 69,
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Pavilion": {
+  "status": "ok",
+  "oc_id": 3327,
+  "name": "Pavilion",
+  "year": 2016,
+  "score": null,
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Peak": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 18750,
+    "name": "PEAK",
+    "year": 2025,
+    "dist": 0,
+    "score": 83
+   }
+  ],
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Peregrin": {
+  "status": "ok",
+  "oc_id": 4725,
+  "name": "Peregrin",
+  "year": 2017,
+  "score": null,
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Pilgrims": {
+  "status": "ok",
+  "oc_id": 8403,
+  "name": "Pilgrims",
+  "year": 2019,
+  "score": 80,
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Pixel People": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 5635,
+    "name": "Pit People",
+    "dist": 0.4285714
+   },
+   {
+    "oc_id": 15916,
+    "name": "Pixel Cafe",
+    "dist": 0.64705884
+   },
+   {
+    "oc_id": 16430,
+    "name": "Pixel Noir",
+    "dist": 0.64705884
+   }
+  ],
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Planet of Lana": {
+  "status": "ok",
+  "oc_id": 14952,
+  "name": "Planet of Lana",
+  "year": 2023,
+  "score": 81,
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Platform Panic": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 17766,
+    "name": "Platform 8",
+    "dist": 0.4375
+   },
+   {
+    "oc_id": 21121,
+    "name": "Pit Panic",
+    "dist": 0.64705884
+   },
+   {
+    "oc_id": 13874,
+    "name": "Plunder Panic",
+    "dist": 0.65
+   }
+  ],
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Pretentious Game": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 13589,
+    "name": "Pretty Girls Game Collection",
+    "dist": 0.71428573
+   },
+   {
+    "oc_id": 19107,
+    "name": "Hot Pot Game",
+    "dist": 0.73913044
+   },
+   {
+    "oc_id": 12385,
+    "name": "Crab Game",
+    "dist": 0.77272725
+   }
+  ],
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Prey": {
+  "status": "ok",
+  "oc_id": 3589,
+  "name": "Prey",
+  "year": 2017,
+  "score": 81,
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Prince of Persia": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 16774,
+    "name": "The Rogue Prince of Persia",
+    "dist": 0.38461536
+   },
+   {
+    "oc_id": 15867,
+    "name": "Prince of Persia: The Lost Crown",
+    "dist": 0.48387098
+   },
+   {
+    "oc_id": 21929,
+    "name": "Saving Princess Of Mars",
+    "dist": 0.70967746
+   }
+  ],
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Prince of Persia 2: The Shadow and the Flame": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 10524,
+    "name": "Prince Of Persia: The Sands Of Time Remake",
+    "dist": 0.5660378
+   },
+   {
+    "oc_id": 15867,
+    "name": "Prince of Persia: The Lost Crown",
+    "dist": 0.6
+   },
+   {
+    "oc_id": 17333,
+    "name": "Prince of Persia: The Lost Crown - Mask of Darkness",
+    "dist": 0.6875
+   }
+  ],
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Project Winter 2.0: Cabin Fever": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 10895,
+    "name": "Project Winter",
+    "dist": 0.5
+   },
+   {
+    "oc_id": 10599,
+    "name": "Project Wingman",
+    "dist": 0.68571424
+   },
+   {
+    "oc_id": 2505,
+    "name": "Project CARS (VR)",
+    "dist": 0.7222222
+   }
+  ],
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Quake III Arena": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 15352,
+    "name": "Quake II",
+    "dist": 0.4375
+   },
+   {
+    "oc_id": 19011,
+    "name": "Mage Arena",
+    "dist": 0.71428573
+   },
+   {
+    "oc_id": 14599,
+    "name": "Kawaii Slime Arena",
+    "dist": 0.75
+   }
+  ],
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "RGB Express": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 8022,
+    "name": "Hero Express",
+    "dist": 0.5294118
+   },
+   {
+    "oc_id": 16626,
+    "name": "Sokobond Express",
+    "dist": 0.61904764
+   },
+   {
+    "oc_id": 14535,
+    "name": "Sushi Bar Express",
+    "dist": 0.6363636
+   }
+  ],
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Rain": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 6412,
+    "name": "Gene Rain",
+    "dist": 0.5
+   },
+   {
+    "oc_id": 7294,
+    "name": "Rainswept",
+    "dist": 0.6363636
+   },
+   {
+    "oc_id": 21193,
+    "name": "Grain Rot",
+    "dist": 0.6363636
+   }
+  ],
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Rayman 2: The Great Escape": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 14617,
+    "name": "Space Ducks: The great escape",
+    "dist": 0.5526316
+   },
+   {
+    "oc_id": 11923,
+    "name": "The Artful Escape",
+    "dist": 0.6666666
+   },
+   {
+    "oc_id": 20967,
+    "name": "The Boys Escape",
+    "dist": 0.6451613
+   }
+  ],
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Rayman Legends": {
+  "status": "ok",
+  "oc_id": 288,
+  "name": "Rayman Legends",
+  "year": 2013,
+  "score": 90,
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Red Dead Redemption": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 15374,
+    "name": "Red Dead Redemption",
+    "year": 2023,
+    "dist": 0,
+    "score": 79
+   },
+   {
+    "oc_id": 3717,
+    "name": "Red Dead Redemption 2",
+    "year": 2018,
+    "dist": 0.10526317,
+    "score": 95
+   }
+  ],
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Red Dead Redemption 2": {
+  "status": "ok",
+  "oc_id": 3717,
+  "name": "Red Dead Redemption 2",
+  "year": 2018,
+  "score": 95,
+  "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Red Dead Redemption: Terrore dall’Oltretomba": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 3717,
+    "name": "Red Dead Redemption 2",
+    "dist": 0.5853659
+   },
+   {
+    "oc_id": 15374,
+    "name": "Red Dead Redemption",
+    "dist": 0.56410253
+   },
+   {
+    "oc_id": 4960,
+    "name": "Road Redemption",
+    "dist": 0.71428573
+   }
+  ],
+  "checked": "2026-12-25T11:30:24+00:00"
  }
 }

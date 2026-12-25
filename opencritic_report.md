@@ -2,7 +2,7 @@
 
 Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i candidati, comunicalo a Claude con l'ID OpenCritic.
 
-## Nessun risultato (135)
+## Nessun risultato (147)
 
 - **2 Dreams** (anno 2014)
     - Dreams (?), ID OpenCritic 8786, distanza 0.22222221
@@ -544,8 +544,56 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Paws and Soul (?), ID OpenCritic 9829, distanza 0.7619048
     - Poems and Codes (?), ID OpenCritic 15747, distanza 0.72727275
     - Push the Box (?), ID OpenCritic 9584, distanza 0.75
+- **Pako Highway** (anno 2022)
+    - Retro Highway (?), ID OpenCritic 12269, distanza 0.57894737
+    - Galaxy Highways (?), ID OpenCritic 19849, distanza 0.6818182
+    - Pathway (?), ID OpenCritic 7574, distanza 0.6875
+- **Pixel People** (anno 2013)
+    - Pit People (?), ID OpenCritic 5635, distanza 0.4285714
+    - Pixel Cafe (?), ID OpenCritic 15916, distanza 0.64705884
+    - Pixel Noir (?), ID OpenCritic 16430, distanza 0.64705884
+- **Platform Panic** (anno 2014)
+    - Platform 8 (?), ID OpenCritic 17766, distanza 0.4375
+    - Pit Panic (?), ID OpenCritic 21121, distanza 0.64705884
+    - Plunder Panic (?), ID OpenCritic 13874, distanza 0.65
+- **Pretentious Game** (anno 2012)
+    - Pretty Girls Game Collection (?), ID OpenCritic 13589, distanza 0.71428573
+    - Hot Pot Game (?), ID OpenCritic 19107, distanza 0.73913044
+    - Crab Game (?), ID OpenCritic 12385, distanza 0.77272725
+- **Prince of Persia** (anno 1989)
+    - The Rogue Prince of Persia (?), ID OpenCritic 16774, distanza 0.38461536
+    - Prince of Persia: The Lost Crown (?), ID OpenCritic 15867, distanza 0.48387098
+    - Saving Princess Of Mars (?), ID OpenCritic 21929, distanza 0.70967746
+- **Prince of Persia 2: The Shadow and the Flame** (anno 1993)
+    - Prince Of Persia: The Sands Of Time Remake (?), ID OpenCritic 10524, distanza 0.5660378
+    - Prince of Persia: The Lost Crown (?), ID OpenCritic 15867, distanza 0.6
+    - Prince of Persia: The Lost Crown - Mask of Darkness (?), ID OpenCritic 17333, distanza 0.6875
+- **Project Winter 2.0: Cabin Fever** (anno 2019)
+    - Project Winter (?), ID OpenCritic 10895, distanza 0.5
+    - Project Wingman (?), ID OpenCritic 10599, distanza 0.68571424
+    - Project CARS (VR) (?), ID OpenCritic 2505, distanza 0.7222222
+- **Quake III Arena** (anno 1999)
+    - Quake II (?), ID OpenCritic 15352, distanza 0.4375
+    - Mage Arena (?), ID OpenCritic 19011, distanza 0.71428573
+    - Kawaii Slime Arena (?), ID OpenCritic 14599, distanza 0.75
+- **RGB Express** (anno 2014)
+    - Hero Express (?), ID OpenCritic 8022, distanza 0.5294118
+    - Sokobond Express (?), ID OpenCritic 16626, distanza 0.61904764
+    - Sushi Bar Express (?), ID OpenCritic 14535, distanza 0.6363636
+- **Rain** (anno 2013)
+    - Gene Rain (?), ID OpenCritic 6412, distanza 0.5
+    - Rainswept (?), ID OpenCritic 7294, distanza 0.6363636
+    - Grain Rot (?), ID OpenCritic 21193, distanza 0.6363636
+- **Rayman 2: The Great Escape** (anno 1999)
+    - Space Ducks: The great escape (?), ID OpenCritic 14617, distanza 0.5526316
+    - The Artful Escape (?), ID OpenCritic 11923, distanza 0.6666666
+    - The Boys Escape (?), ID OpenCritic 20967, distanza 0.6451613
+- **Red Dead Redemption: Terrore dall’Oltretomba** (anno 2010)
+    - Red Dead Redemption 2 (?), ID OpenCritic 3717, distanza 0.5853659
+    - Red Dead Redemption (?), ID OpenCritic 15374, distanza 0.56410253
+    - Road Redemption (?), ID OpenCritic 4960, distanza 0.71428573
 
-## Da controllare (anno diverso o più risultati) (27)
+## Da controllare (anno diverso o più risultati) (29)
 
 - **Borderlands** (anno 2009)
     - Borderlands 3 (2019), ID OpenCritic 7656, distanza 0.14285713
@@ -613,5 +661,10 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Overland (2016), ID OpenCritic 8269, distanza 0
 - **PAKO - Car Chase Simulator** (anno 2014)
     - PAKO Car Chase Simulator (2017), ID OpenCritic 3889, distanza 0
+- **Peak** (anno 2013)
+    - PEAK (2025), ID OpenCritic 18750, distanza 0
+- **Red Dead Redemption** (anno 2010)
+    - Red Dead Redemption (2023), ID OpenCritic 15374, distanza 0
+    - Red Dead Redemption 2 (2018), ID OpenCritic 3717, distanza 0.10526317
 
-Riepilogo: voti trovati 93, abbinati senza voto 10, ancora da cercare 129. Richieste oggi: 36 (ricerche 24). Fermato: budget giornaliero esaurito.
+Riepilogo: voti trovati 101, abbinati senza voto 12, ancora da cercare 105. Richieste oggi: 37 (ricerche 24). Fermato: budget giornaliero esaurito.

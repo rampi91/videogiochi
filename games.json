@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:27:21+00:00",
+ "updated": "2026-12-25T11:30:16+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -1456,11 +1456,11 @@
      "Embark Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9rk1.jpg",
-    "rating": 81.84096138644256,
-    "rating_count": 278,
+    "rating": 81.66159493616192,
+    "rating_count": 279,
     "critic_rating": 89.25,
     "critic_count": 4,
-    "total_rating": 85.54548069322128
+    "total_rating": 85.45579746808096
    },
    "rows": [
     {
@@ -14416,11 +14416,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbd.jpg",
-    "rating": 89.54197824247396,
-    "rating_count": 6104,
+    "rating": 89.54181900362718,
+    "rating_count": 6105,
     "critic_rating": 88.13793103448276,
     "critic_count": 27,
-    "total_rating": 88.83995463847836
+    "total_rating": 88.83987501905497
    },
    "rows": [
     {
@@ -14522,11 +14522,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 95.76632295148663,
-    "rating_count": 444,
+    "rating": 95.78013756663356,
+    "rating_count": 450,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 96.21649480907665
+    "total_rating": 96.2234021166501
    },
    "rows": [
     {
@@ -20972,11 +20972,11 @@
      "Insomniac Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r77.jpg",
-    "rating": 87.08569322439735,
-    "rating_count": 2219,
+    "rating": 87.08587389749239,
+    "rating_count": 2220,
     "critic_rating": 89.6875,
     "critic_count": 16,
-    "total_rating": 88.38659661219867
+    "total_rating": 88.38668694874619
    },
    "rows": [
     {
@@ -25776,8 +25776,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 78,
+   "opencritic_id": 16005
   },
   {
    "title": "Pathfinder: Kingmaker",
@@ -25845,8 +25845,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 72,
+   "opencritic_id": 6698
   },
   {
    "title": "Pathway",
@@ -25914,8 +25914,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 69,
+   "opencritic_id": 7574
   },
   {
    "title": "Pavilion",
@@ -25985,7 +25985,7 @@
     }
    ],
    "critica": null,
-   "opencritic_id": null
+   "opencritic_id": 3327
   },
   {
    "title": "Peak",
@@ -26118,7 +26118,7 @@
     }
    ],
    "critica": null,
-   "opencritic_id": null
+   "opencritic_id": 4725
   },
   {
    "title": "Pilgrims",
@@ -26186,8 +26186,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 80,
+   "opencritic_id": 8403
   },
   {
    "title": "Pixel People",
@@ -26322,8 +26322,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 81,
+   "opencritic_id": 14952
   },
   {
    "title": "Planet of Lana II",
@@ -26829,8 +26829,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 81,
+   "opencritic_id": 3589
   },
   {
    "title": "Prince of Persia",
@@ -26926,7 +26926,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ek1.jpg",
     "rating": 70.9899345743543,
-    "rating_count": 48,
+    "rating_count": 47,
     "critic_rating": 30.0,
     "critic_count": 1,
     "total_rating": 50.49496728717715
@@ -27554,8 +27554,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 90,
+   "opencritic_id": 288
   },
   {
    "title": "RECUR",
@@ -27718,11 +27718,11 @@
      "Rockstar Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
-    "rating": 93.3226736584468,
-    "rating_count": 3997,
+    "rating": 93.32273306731827,
+    "rating_count": 3998,
     "critic_rating": 94.05882352941177,
     "critic_count": 17,
-    "total_rating": 93.69074859392929
+    "total_rating": 93.69077829836502
    },
    "rows": [
     {
@@ -27760,8 +27760,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 95,
+   "opencritic_id": 3717
   },
   {
    "title": "Red Dead Redemption: Terrore dall’Oltretomba",
@@ -32910,11 +32910,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7f.jpg",
-    "rating": 92.72455238112776,
-    "rating_count": 3674,
+    "rating": 92.7244848535542,
+    "rating_count": 3675,
     "critic_rating": 91.53846153846153,
     "critic_count": 13,
-    "total_rating": 92.13150695979465
+    "total_rating": 92.13147319600787
    },
    "rows": [
     {
