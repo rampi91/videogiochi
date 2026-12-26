@@ -4457,5 +4457,311 @@
    }
   ],
   "checked": "2026-12-25T11:30:24+00:00"
+ },
+ "Redungeon": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 12356,
+    "name": "Undungeon",
+    "dist": 0.57142854
+   },
+   {
+    "oc_id": 6908,
+    "name": "Dead Dungeon",
+    "dist": 0.625
+   },
+   {
+    "oc_id": 14330,
+    "name": "UnderDungeon",
+    "dist": 0.64705884
+   }
+  ],
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "Return to Monkey Island": {
+  "status": "ok",
+  "oc_id": 13681,
+  "name": "Return to Monkey Island",
+  "year": 2022,
+  "score": 87,
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "RiME": {
+  "status": "ok",
+  "oc_id": 4151,
+  "name": "RiME",
+  "year": 2017,
+  "score": 79,
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "Rise of the Tomb Raider: 20 Years Celebration": {
+  "status": "ok",
+  "oc_id": 3414,
+  "name": "Rise of the Tomb Raider: 20 Year Celebration",
+  "year": 2016,
+  "score": 84,
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "Rising Storm 2: Vietnam": {
+  "status": "ok",
+  "oc_id": 4414,
+  "name": "Rising Storm 2: Vietnam",
+  "year": 2017,
+  "score": 79,
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "Risk of Rain 2": {
+  "status": "ok",
+  "oc_id": 8251,
+  "name": "Risk of Rain 2",
+  "year": 2019,
+  "score": 86,
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "Robocraft": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 18563,
+    "name": "RoadCraft",
+    "dist": 0.57142854
+   },
+   {
+    "oc_id": 7541,
+    "name": "Exocraft",
+    "dist": 0.64285713
+   },
+   {
+    "oc_id": 16690,
+    "name": "Robobeat",
+    "dist": 0.73333335
+   }
+  ],
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "Rust Bucket": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 4544,
+    "name": "Runbow Pocket",
+    "dist": 0.7619048
+   },
+   {
+    "oc_id": 11895,
+    "name": "Rustler",
+    "dist": 0.75
+   },
+   {
+    "oc_id": 5452,
+    "name": "Rust",
+    "dist": 0.5833334
+   }
+  ],
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "Ruzzle": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 9735,
+    "name": "RunPuzzle",
+    "dist": 0.45454544
+   },
+   {
+    "oc_id": 14582,
+    "name": "Bazzle",
+    "dist": 0.72727275
+   },
+   {
+    "oc_id": 19448,
+    "name": "Portal Puzzle",
+    "dist": 0.75
+   }
+  ],
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "SPLITGATE: Arena Reloaded": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 7822,
+    "name": "Splitgate: Arena Warfare",
+    "dist": 0.5
+   },
+   {
+    "oc_id": 21417,
+    "name": "​SiN Reloaded",
+    "dist": 0.64285713
+   },
+   {
+    "oc_id": 9161,
+    "name": "Syder Reloaded",
+    "dist": 0.6666666
+   }
+  ],
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "STALCRAFT: X": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 20571,
+    "name": "SpaceCraft",
+    "dist": 0.7222222
+   },
+   {
+    "oc_id": 21065,
+    "name": "Suncraft",
+    "dist": 0.6875
+   },
+   {
+    "oc_id": 17602,
+    "name": "STRAFTAT",
+    "dist": 0.7647059
+   }
+  ],
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "STAR WARS: Squadrons": {
+  "status": "ok",
+  "oc_id": 9642,
+  "name": "Star Wars: Squadrons",
+  "year": 2020,
+  "score": 79,
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "SUPER BUILD": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 4615,
+    "name": "Super Cloudbuilt",
+    "dist": 0.61904764
+   },
+   {
+    "oc_id": 15701,
+    "name": "Super 56",
+    "dist": 0.6
+   },
+   {
+    "oc_id": 13538,
+    "name": "Super Bullet Break",
+    "dist": 0.6363636
+   }
+  ],
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "Sable": {
+  "status": "ok",
+  "oc_id": 12008,
+  "name": "Sable",
+  "year": 2021,
+  "score": 75,
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "Sail Forth": {
+  "status": "ok",
+  "oc_id": 14145,
+  "name": "Sail Forth",
+  "year": 2022,
+  "score": 77,
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "Samorost 1": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 2373,
+    "name": "Samorost 3",
+    "year": 2016,
+    "dist": 0.3076923,
+    "score": 78
+   }
+  ],
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "Samorost 2": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 2373,
+    "name": "Samorost 3",
+    "year": 2016,
+    "dist": 0.3076923,
+    "score": 78
+   }
+  ],
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "Samorost 3": {
+  "status": "ok",
+  "oc_id": 2373,
+  "name": "Samorost 3",
+  "year": 2016,
+  "score": 78,
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "ScourgeBringer": {
+  "status": "ok",
+  "oc_id": 10105,
+  "name": "ScourgeBringer",
+  "year": 2020,
+  "score": 81,
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "Seashine": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 21809,
+    "name": "Reshine",
+    "dist": 0.6923077
+   },
+   {
+    "oc_id": 3772,
+    "name": "Rise & Shine",
+    "dist": 0.6666666
+   },
+   {
+    "oc_id": 13416,
+    "name": "Sine",
+    "dist": 0.72727275
+   }
+  ],
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "Security 51": {
+  "status": "ok",
+  "oc_id": 21158,
+  "name": "Security 51",
+  "year": 2026,
+  "score": 75,
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "Shadow of the Tomb Raider": {
+  "status": "ok",
+  "oc_id": 6015,
+  "name": "Shadow of the Tomb Raider",
+  "year": 2018,
+  "score": 80,
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "She Remembered Caterpillars": {
+  "status": "ok",
+  "oc_id": 3822,
+  "name": "She Remembered Caterpillars",
+  "year": 2017,
+  "score": 79,
+  "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "Sid Meier’s Civilization VI": {
+  "status": "ok",
+  "oc_id": 2719,
+  "name": "Sid Meier's Civilization VI",
+  "year": 2016,
+  "score": 89,
+  "checked": "2026-12-26T10:57:58+00:00"
  }
 }

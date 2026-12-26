@@ -2,7 +2,7 @@
 
 Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i candidati, comunicalo a Claude con l'ID OpenCritic.
 
-## Nessun risultato (147)
+## Nessun risultato (155)
 
 - **2 Dreams** (anno 2014)
     - Dreams (?), ID OpenCritic 8786, distanza 0.22222221
@@ -592,8 +592,40 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Red Dead Redemption 2 (?), ID OpenCritic 3717, distanza 0.5853659
     - Red Dead Redemption (?), ID OpenCritic 15374, distanza 0.56410253
     - Road Redemption (?), ID OpenCritic 4960, distanza 0.71428573
+- **Redungeon** (anno 2016)
+    - Undungeon (?), ID OpenCritic 12356, distanza 0.57142854
+    - Dead Dungeon (?), ID OpenCritic 6908, distanza 0.625
+    - UnderDungeon (?), ID OpenCritic 14330, distanza 0.64705884
+- **Robocraft** (anno 2013)
+    - RoadCraft (?), ID OpenCritic 18563, distanza 0.57142854
+    - Exocraft (?), ID OpenCritic 7541, distanza 0.64285713
+    - Robobeat (?), ID OpenCritic 16690, distanza 0.73333335
+- **Rust Bucket** (anno 2015)
+    - Runbow Pocket (?), ID OpenCritic 4544, distanza 0.7619048
+    - Rustler (?), ID OpenCritic 11895, distanza 0.75
+    - Rust (?), ID OpenCritic 5452, distanza 0.5833334
+- **Ruzzle** (anno 2012)
+    - RunPuzzle (?), ID OpenCritic 9735, distanza 0.45454544
+    - Bazzle (?), ID OpenCritic 14582, distanza 0.72727275
+    - Portal Puzzle (?), ID OpenCritic 19448, distanza 0.75
+- **SPLITGATE: Arena Reloaded** (anno 2025)
+    - Splitgate: Arena Warfare (?), ID OpenCritic 7822, distanza 0.5
+    - ​SiN Reloaded (?), ID OpenCritic 21417, distanza 0.64285713
+    - Syder Reloaded (?), ID OpenCritic 9161, distanza 0.6666666
+- **STALCRAFT: X** (anno 2022)
+    - SpaceCraft (?), ID OpenCritic 20571, distanza 0.7222222
+    - Suncraft (?), ID OpenCritic 21065, distanza 0.6875
+    - STRAFTAT (?), ID OpenCritic 17602, distanza 0.7647059
+- **SUPER BUILD** (anno 2019)
+    - Super Cloudbuilt (?), ID OpenCritic 4615, distanza 0.61904764
+    - Super 56 (?), ID OpenCritic 15701, distanza 0.6
+    - Super Bullet Break (?), ID OpenCritic 13538, distanza 0.6363636
+- **Seashine** (anno 2015)
+    - Reshine (?), ID OpenCritic 21809, distanza 0.6923077
+    - Rise & Shine (?), ID OpenCritic 3772, distanza 0.6666666
+    - Sine (?), ID OpenCritic 13416, distanza 0.72727275
 
-## Da controllare (anno diverso o più risultati) (29)
+## Da controllare (anno diverso o più risultati) (31)
 
 - **Borderlands** (anno 2009)
     - Borderlands 3 (2019), ID OpenCritic 7656, distanza 0.14285713
@@ -666,5 +698,9 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
 - **Red Dead Redemption** (anno 2010)
     - Red Dead Redemption (2023), ID OpenCritic 15374, distanza 0
     - Red Dead Redemption 2 (2018), ID OpenCritic 3717, distanza 0.10526317
+- **Samorost 1** (anno 2003)
+    - Samorost 3 (2016), ID OpenCritic 2373, distanza 0.3076923
+- **Samorost 2** (anno 2005)
+    - Samorost 3 (2016), ID OpenCritic 2373, distanza 0.3076923
 
-Riepilogo: voti trovati 101, abbinati senza voto 12, ancora da cercare 105. Richieste oggi: 37 (ricerche 24). Fermato: budget giornaliero esaurito.
+Riepilogo: voti trovati 115, abbinati senza voto 12, ancora da cercare 81. Richieste oggi: 40 (ricerche 24). Fermato: budget giornaliero esaurito.

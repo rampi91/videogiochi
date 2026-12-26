@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:30:16+00:00",
+ "updated": "2026-12-26T10:57:52+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -827,11 +827,11 @@
      "The Chinese Room"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rdf.jpg",
-    "rating": 67.22410545360039,
-    "rating_count": 257,
+    "rating": 67.22297594116091,
+    "rating_count": 258,
     "critic_rating": 72.625,
     "critic_count": 8,
-    "total_rating": 69.92455272680019
+    "total_rating": 69.92398797058046
    },
    "rows": [
     {
@@ -966,11 +966,11 @@
      "Frictional Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5us3.jpg",
-    "rating": 72.9871723949716,
-    "rating_count": 86,
+    "rating": 72.98644322001502,
+    "rating_count": 87,
     "critic_rating": 84.5,
     "critic_count": 4,
-    "total_rating": 78.7435861974858
+    "total_rating": 78.74322161000751
    },
    "rows": [
     {
@@ -1035,11 +1035,11 @@
      "Frictional Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qq5.jpg",
-    "rating": 77.83153661600713,
-    "rating_count": 550,
+    "rating": 77.83183809864687,
+    "rating_count": 551,
     "critic_rating": 89.0,
     "critic_count": 2,
-    "total_rating": 83.41576830800356
+    "total_rating": 83.41591904932343
    },
    "rows": [
     {
@@ -1652,11 +1652,11 @@
      "Team Asobi"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9hb4.jpg",
-    "rating": 83.95099168782397,
-    "rating_count": 329,
+    "rating": 83.9506817333506,
+    "rating_count": 330,
     "critic_rating": 80.83333333333333,
     "critic_count": 6,
-    "total_rating": 82.39216251057866
+    "total_rating": 82.39200753334197
    },
    "rows": [
     {
@@ -2763,11 +2763,11 @@
      "2K Marin"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mlj.jpg",
-    "rating": 80.87988769442433,
-    "rating_count": 1126,
+    "rating": 80.88016021828075,
+    "rating_count": 1127,
     "critic_rating": 87.0,
     "critic_count": 6,
-    "total_rating": 83.93994384721216
+    "total_rating": 83.94008010914038
    },
    "rows": [
     {
@@ -2834,11 +2834,11 @@
      "Irrational Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2n12.jpg",
-    "rating": 85.64424745796393,
-    "rating_count": 2715,
+    "rating": 85.64430536918638,
+    "rating_count": 2716,
     "critic_rating": 93.21428571428571,
     "critic_count": 14,
-    "total_rating": 89.42926658612481
+    "total_rating": 89.42929554173605
    },
    "rows": [
     {
@@ -3108,11 +3108,11 @@
      "Gearbox Software"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20tx.jpg",
-    "rating": 78.76886673052545,
-    "rating_count": 1037,
+    "rating": 78.76899914572006,
+    "rating_count": 1038,
     "critic_rating": 80.0,
     "critic_count": 8,
-    "total_rating": 79.38443336526272
+    "total_rating": 79.38449957286002
    },
    "rows": [
     {
@@ -3177,11 +3177,11 @@
      "Gearbox Software"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ba3.jpg",
-    "rating": 83.64184215120079,
-    "rating_count": 1881,
+    "rating": 83.6401082258571,
+    "rating_count": 1882,
     "critic_rating": 80.70588235294117,
     "critic_count": 17,
-    "total_rating": 82.17386225207099
+    "total_rating": 82.17299528939914
    },
    "rows": [
     {
@@ -3249,7 +3249,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20r3.jpg",
     "rating": 76.23625627159997,
-    "rating_count": 601,
+    "rating_count": 602,
     "critic_rating": 81.0,
     "critic_count": 14,
     "total_rating": 78.61812813579999
@@ -3321,11 +3321,11 @@
      "Gearbox Software"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20tq.jpg",
-    "rating": 71.84054674999688,
-    "rating_count": 419,
+    "rating": 71.84048765500475,
+    "rating_count": 420,
     "critic_rating": 75.46666666666667,
     "critic_count": 15,
-    "total_rating": 73.65360670833178
+    "total_rating": 73.65357716083571
    },
    "rows": [
     {
@@ -4340,11 +4340,11 @@
      "Konami"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobcm9.jpg",
-    "rating": 76.15581621477182,
-    "rating_count": 112,
+    "rating": 76.15727924920915,
+    "rating_count": 113,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 76.15581621477182
+    "total_rating": 76.15727924920915
    },
    "rows": [
     {
@@ -5528,11 +5528,11 @@
      "Remedy Entertainment"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc64f.jpg",
-    "rating": 85.16651602356164,
-    "rating_count": 55,
+    "rating": 85.17103774375578,
+    "rating_count": 57,
     "critic_rating": 88.2,
     "critic_count": 5,
-    "total_rating": 86.68325801178082
+    "total_rating": 86.68551887187789
    },
    "rows": [
     {
@@ -6846,11 +6846,11 @@
      "CD Projekt RED"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaih8.jpg",
-    "rating": 83.50616607753383,
-    "rating_count": 1694,
+    "rating": 83.36154979168185,
+    "rating_count": 1699,
     "critic_rating": 75.23809523809524,
     "critic_count": 21,
-    "total_rating": 79.37213065781454
+    "total_rating": 79.29982251488855
    },
    "rows": [
     {
@@ -7696,11 +7696,11 @@
      "Kojima Productions"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsvh.jpg",
-    "rating": 85.94301923218673,
-    "rating_count": 919,
+    "rating": 85.94186748747758,
+    "rating_count": 921,
     "critic_rating": 84.41176470588235,
     "critic_count": 17,
-    "total_rating": 85.17739196903455
+    "total_rating": 85.17681609667997
    },
    "rows": [
     {
@@ -7829,11 +7829,11 @@
      "Kojima Productions"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ipx.jpg",
-    "rating": 89.46433993267738,
-    "rating_count": 120,
+    "rating": 89.46929184877773,
+    "rating_count": 121,
     "critic_rating": 92.16666666666667,
     "critic_count": 6,
-    "total_rating": 90.81550329967203
+    "total_rating": 90.8179792577222
    },
    "rows": [
     {
@@ -12035,11 +12035,11 @@
      "Square"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2xx4.jpg",
-    "rating": 70.01773017246022,
-    "rating_count": 70,
+    "rating": 70.02223609680354,
+    "rating_count": 71,
     "critic_rating": 40.0,
     "critic_count": 1,
-    "total_rating": 55.00886508623011
+    "total_rating": 55.01111804840177
    },
    "rows": [
     {
@@ -14416,11 +14416,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbd.jpg",
-    "rating": 89.54181900362718,
-    "rating_count": 6105,
+    "rating": 89.54161707178181,
+    "rating_count": 6107,
     "critic_rating": 88.13793103448276,
     "critic_count": 27,
-    "total_rating": 88.83987501905497
+    "total_rating": 88.83977405313229
    },
    "rows": [
     {
@@ -14522,11 +14522,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 95.78013756663356,
-    "rating_count": 450,
+    "rating": 95.76384590060657,
+    "rating_count": 455,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 96.2234021166501
+    "total_rating": 96.21525628363662
    },
    "rows": [
     {
@@ -16350,7 +16350,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2gvu.jpg",
     "rating": 85.4156171340488,
-    "rating_count": 389,
+    "rating_count": 390,
     "critic_rating": 91.8,
     "critic_count": 10,
     "total_rating": 88.60780856702439
@@ -16484,11 +16484,11 @@
      "Guerrilla Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2una.jpg",
-    "rating": 87.26658555909924,
-    "rating_count": 2503,
+    "rating": 87.26636924576957,
+    "rating_count": 2505,
     "critic_rating": 88.84615384615384,
     "critic_count": 26,
-    "total_rating": 88.05636970262654
+    "total_rating": 88.0562615459617
    },
    "rows": [
     {
@@ -16654,11 +16654,11 @@
      "Heart Machine"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2edn.jpg",
-    "rating": 80.32549592691353,
-    "rating_count": 258,
+    "rating": 80.325477021196,
+    "rating_count": 259,
     "critic_rating": 88.9090909090909,
     "critic_count": 11,
-    "total_rating": 84.61729341800222
+    "total_rating": 84.61728396514346
    },
    "rows": [
     {
@@ -17160,11 +17160,11 @@
      "Playdead"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2fca.jpg",
-    "rating": 85.67599337440564,
-    "rating_count": 1660,
+    "rating": 85.67565656779078,
+    "rating_count": 1662,
     "critic_rating": 92.48717948717949,
     "critic_count": 39,
-    "total_rating": 89.08158643079256
+    "total_rating": 89.08141802748514
    },
    "rows": [
     {
@@ -17638,11 +17638,11 @@
      "Hazelight Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob22v.jpg",
-    "rating": 88.24661722285742,
-    "rating_count": 1206,
+    "rating": 88.24604895414558,
+    "rating_count": 1208,
     "critic_rating": 90.26666666666667,
     "critic_count": 15,
-    "total_rating": 89.25664194476204
+    "total_rating": 89.25635781040612
    },
    "rows": [
     {
@@ -17953,7 +17953,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9lk.jpg",
     "rating": 85.43793862809552,
-    "rating_count": 1193,
+    "rating_count": 1194,
     "critic_rating": 93.85714285714286,
     "critic_count": 14,
     "total_rating": 89.64754074261919
@@ -18463,11 +18463,11 @@
      "Konami"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9o2.jpg",
-    "rating": 69.08581042790202,
-    "rating_count": 17,
+    "rating": 69.17749635723723,
+    "rating_count": 18,
     "critic_rating": null,
     "critic_count": null,
-    "total_rating": 69.08581042790202
+    "total_rating": 69.17749635723723
    },
    "rows": [
     {
@@ -19362,7 +19362,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r8e.jpg",
     "rating": 82.98195569180496,
-    "rating_count": 1917,
+    "rating_count": 1918,
     "critic_rating": 78.83783783783784,
     "critic_count": 7,
     "total_rating": 80.9098967648214
@@ -19704,11 +19704,11 @@
      "Playdead"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qrs.jpg",
-    "rating": 80.93860985308521,
-    "rating_count": 1638,
+    "rating": 80.93844261183554,
+    "rating_count": 1639,
     "critic_rating": 84.0,
     "critic_count": 10,
-    "total_rating": 82.4693049265426
+    "total_rating": 82.46922130591777
    },
    "rows": [
     {
@@ -20292,11 +20292,11 @@
      "Media Molecule"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4p0f.jpg",
-    "rating": 79.09881390123698,
-    "rating_count": 277,
+    "rating": 79.09941934610536,
+    "rating_count": 278,
     "critic_rating": 96.0,
     "critic_count": 9,
-    "total_rating": 87.54940695061849
+    "total_rating": 87.54970967305269
    },
    "rows": [
     {
@@ -23811,11 +23811,11 @@
      "Hello Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocnm2.jpg",
-    "rating": 71.67134260677048,
-    "rating_count": 645,
+    "rating": 71.67416012843356,
+    "rating_count": 646,
     "critic_rating": 73.84210526315789,
     "critic_count": 38,
-    "total_rating": 72.75672393496419
+    "total_rating": 72.75813269579572
    },
    "rows": [
     {
@@ -24853,11 +24853,11 @@
      "Mobius Digital"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65ac.jpg",
-    "rating": 89.52392336580922,
-    "rating_count": 904,
+    "rating": 89.52541992111995,
+    "rating_count": 905,
     "critic_rating": 84.71428571428571,
     "critic_count": 7,
-    "total_rating": 87.11910454004746
+    "total_rating": 87.11985281770282
    },
    "rows": [
     {
@@ -26555,11 +26555,11 @@
      "Capcom"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxnx.jpg",
-    "rating": 87.06939823138563,
-    "rating_count": 153,
+    "rating": 87.066360143843,
+    "rating_count": 154,
     "critic_rating": 87.5,
     "critic_count": 6,
-    "total_rating": 87.28469911569282
+    "total_rating": 87.28318007192149
    },
    "rows": [
     {
@@ -27648,11 +27648,11 @@
      "Rockstar San Diego"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lcv.jpg",
-    "rating": 89.06157687961665,
-    "rating_count": 2612,
+    "rating": 89.06122459278527,
+    "rating_count": 2613,
     "critic_rating": 91.8,
     "critic_count": 8,
-    "total_rating": 90.43078843980832
+    "total_rating": 90.43061229639264
    },
    "rows": [
     {
@@ -27718,11 +27718,11 @@
      "Rockstar Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
-    "rating": 93.32273306731827,
-    "rating_count": 3998,
+    "rating": 93.32228126490443,
+    "rating_count": 4002,
     "critic_rating": 94.05882352941177,
     "critic_count": 17,
-    "total_rating": 93.69077829836502
+    "total_rating": 93.6905523971581
    },
    "rows": [
     {
@@ -27928,7 +27928,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co92d9.jpg",
     "rating": 72.12472511530618,
-    "rating_count": 249,
+    "rating_count": 250,
     "critic_rating": 72.88,
     "critic_count": 12,
     "total_rating": 72.50236255765309
@@ -28034,8 +28034,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 87,
+   "opencritic_id": 13681
   },
   {
    "title": "Returnal",
@@ -28270,8 +28270,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 79,
+   "opencritic_id": 4151
   },
   {
    "title": "Rinthine",
@@ -28406,8 +28406,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 84,
+   "opencritic_id": 3414
   },
   {
    "title": "Rising Storm 2: Vietnam",
@@ -28478,8 +28478,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 79,
+   "opencritic_id": 4414
   },
   {
    "title": "Risk of Rain 2",
@@ -28550,8 +28550,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 86,
+   "opencritic_id": 8251
   },
   {
    "title": "Road 96",
@@ -28576,11 +28576,11 @@
      "DigixArt"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co77x7.jpg",
-    "rating": 73.86546621439831,
-    "rating_count": 148,
+    "rating": 73.86521789571763,
+    "rating_count": 149,
     "critic_rating": 83.0,
     "critic_count": 8,
-    "total_rating": 78.43273310719916
+    "total_rating": 78.43260894785882
    },
    "rows": [
     {
@@ -28924,8 +28924,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 75,
+   "opencritic_id": 12008
   },
   {
    "title": "Sackboy: una grande avventura",
@@ -29061,8 +29061,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 77,
+   "opencritic_id": 14145
   },
   {
    "title": "Samorost 1",
@@ -29270,8 +29270,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 78,
+   "opencritic_id": 2373
   },
   {
    "title": "ScourgeBringer",
@@ -29340,8 +29340,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 81,
+   "opencritic_id": 10105
   },
   {
    "title": "Seashine",
@@ -29474,8 +29474,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 75,
+   "opencritic_id": 21158
   },
   {
    "title": "Shadow of the Tomb Raider",
@@ -29546,8 +29546,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 80,
+   "opencritic_id": 6015
   },
   {
    "title": "She Remembered Caterpillars",
@@ -29615,8 +29615,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 79,
+   "opencritic_id": 3822
   },
   {
    "title": "Sid Meier’s Civilization VI",
@@ -29683,8 +29683,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 89,
+   "opencritic_id": 2719
   },
   {
    "title": "SimCity 3000",
@@ -30577,8 +30577,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 79,
+   "opencritic_id": 9642
   },
   {
    "title": "Starfield",
@@ -33047,7 +33047,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa1gq.jpg",
     "rating": 92.8377114322472,
-    "rating_count": 831,
+    "rating_count": 832,
     "critic_rating": 77.33333333333333,
     "critic_count": 12,
     "total_rating": 85.08552238279026
@@ -33150,11 +33150,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ziw.jpg",
-    "rating": 90.39117222739449,
+    "rating": 90.3890301385052,
     "rating_count": 1861,
     "critic_rating": 95.18181818181819,
     "critic_count": 11,
-    "total_rating": 92.78649520460634
+    "total_rating": 92.7854241601617
    },
    "rows": [
     {
