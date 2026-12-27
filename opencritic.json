@@ -4763,5 +4763,363 @@
   "year": 2016,
   "score": 89,
   "checked": "2026-12-26T10:57:58+00:00"
+ },
+ "SimCity 3000": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 5315,
+    "name": "DEATHPIT 3000",
+    "dist": 0.77272725
+   },
+   {
+    "oc_id": 9717,
+    "name": "Ghost Grab 3000",
+    "dist": 0.7826087
+   },
+   {
+    "oc_id": 15117,
+    "name": "Silicon City",
+    "dist": 0.7619048
+   }
+  ],
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "SimCity BuildIt": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 18759,
+    "name": "Kity Builder",
+    "dist": 0.6818182
+   },
+   {
+    "oc_id": 13499,
+    "name": "Urbek City Builder",
+    "dist": 0.7037037
+   },
+   {
+    "oc_id": 13859,
+    "name": "Bus Simulator: City Ride",
+    "dist": 0.75
+   }
+  ],
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "SimCity Societies": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 3205,
+    "name": "Big City Stories",
+    "dist": 0.78571427
+   },
+   {
+    "oc_id": 9216,
+    "name": "The Unholy Society",
+    "dist": 0.7586207
+   },
+   {
+    "oc_id": 3537,
+    "name": "The Sims 4: City Living",
+    "dist": 0.8235294
+   }
+  ],
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "Sky: Figli della Luce": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 19206,
+    "name": "Sky of Destruction",
+    "dist": 0.8235294
+   },
+   {
+    "oc_id": 3251,
+    "name": "Filthy Lucre",
+    "dist": 0.8275862
+   },
+   {
+    "oc_id": 17914,
+    "name": "Delta Force",
+    "dist": 0.82142854
+   }
+  ],
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "Smash Hit": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 20478,
+    "name": "Smash it Wild",
+    "dist": 0.58823526
+   },
+   {
+    "oc_id": 6786,
+    "name": "Smash Hit Plunder",
+    "dist": 0.44444442
+   },
+   {
+    "oc_id": 1928,
+    "name": "Smash Derby",
+    "dist": 0.625
+   }
+  ],
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "Spirit of the North": {
+  "status": "ok",
+  "oc_id": 8528,
+  "name": "Spirit of the North",
+  "year": 2019,
+  "score": 63,
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "Starman": {
+  "status": "ok",
+  "oc_id": 6315,
+  "name": "Starman",
+  "year": 2018,
+  "score": null,
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "Stealth Inc 2: A Game of Clones": {
+  "status": "ok",
+  "oc_id": 51,
+  "name": "Stealth Inc 2: A Game of Clones",
+  "year": 2014,
+  "score": 80,
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "Stealth Inc: A Clone in the Dark": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 15733,
+    "name": "Alone in the Dark",
+    "dist": 0.5
+   },
+   {
+    "oc_id": 16050,
+    "name": "Alone in the Dark (2024)",
+    "dist": 0.5675676
+   },
+   {
+    "oc_id": 51,
+    "name": "Stealth Inc 2: A Game of Clones",
+    "dist": 0.54761904
+   }
+  ],
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "Stories Untold": {
+  "status": "ok",
+  "oc_id": 3997,
+  "name": "Stories Untold",
+  "year": 2017,
+  "score": 79,
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "Stranger Cases": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 10087,
+    "name": "Strange Creatures",
+    "dist": 0.625
+   },
+   {
+    "oc_id": 6212,
+    "name": "Strange Brigade",
+    "dist": 0.7083334
+   },
+   {
+    "oc_id": 19072,
+    "name": "Strange Antiquities",
+    "dist": 0.7037037
+   }
+  ],
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "Styx: Master of Shadows": {
+  "status": "ok",
+  "oc_id": 199,
+  "name": "Styx: Master of Shadows",
+  "year": 2014,
+  "score": 68,
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "Styx: Shards of Darkness": {
+  "status": "ok",
+  "oc_id": 4000,
+  "name": "Styx: Shards of Darkness",
+  "year": 2017,
+  "score": 72,
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "Super Dangerous Dungeons": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 1647,
+    "name": "Super Dungeon Bros",
+    "dist": 0.55172414
+   },
+   {
+    "oc_id": 5368,
+    "name": "Super Dungeon Boy",
+    "dist": 0.53571427
+   },
+   {
+    "oc_id": 2780,
+    "name": "Dangerous Golf",
+    "dist": 0.64285713
+   }
+  ],
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "Super Mario Kart": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 6224,
+    "name": "Super Mario Party",
+    "year": 2018,
+    "dist": 0.40909094,
+    "score": 77
+   }
+  ],
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "Super Mario Run": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 15131,
+    "name": "Super Mario RPG",
+    "dist": 0.31578946
+   },
+   {
+    "oc_id": 1521,
+    "name": "Super Mario Maker",
+    "dist": 0.36842108
+   },
+   {
+    "oc_id": 6224,
+    "name": "Super Mario Party",
+    "dist": 0.45454544
+   }
+  ],
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "Super Mario World": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 753,
+    "name": "Super Mario 3D World",
+    "year": 2013,
+    "dist": 0.14285713,
+    "score": 93
+   }
+  ],
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "Super Meat Boy Forever": {
+  "status": "ok",
+  "oc_id": 7498,
+  "name": "Super Meat Boy Forever",
+  "year": 2019,
+  "score": 67,
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "Super Space Club": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 2919,
+    "name": "Super Space Pug",
+    "dist": 0.45
+   },
+   {
+    "oc_id": 4615,
+    "name": "Super Cloudbuilt",
+    "dist": 0.68
+   },
+   {
+    "oc_id": 11417,
+    "name": "Curved Space",
+    "dist": 0.6818182
+   }
+  ],
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "Supraland": {
+  "status": "ok",
+  "oc_id": 7614,
+  "name": "Supraland",
+  "year": 2018,
+  "score": 77,
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "Sword & Sworcery": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 7762,
+    "name": "Swag and Sorcery",
+    "dist": 0.45
+   },
+   {
+    "oc_id": 2232,
+    "name": "Swords and Sorcery - Underworld",
+    "dist": 0.51724136
+   },
+   {
+    "oc_id": 7615,
+    "name": "Sword and Fairy 6",
+    "dist": 0.5
+   }
+  ],
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "TOEM": {
+  "status": "ok",
+  "oc_id": 11956,
+  "name": "TOEM",
+  "year": 2021,
+  "score": 80,
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "The Battle of Polytopia": {
+  "status": "ok",
+  "oc_id": 11027,
+  "name": "The Battle of Polytopia",
+  "year": 2016,
+  "score": 71,
+  "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "The Birdcage": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 1833,
+    "name": "The Bridge",
+    "dist": 0.6666666
+   },
+   {
+    "oc_id": 19713,
+    "name": "BIRDCAGE",
+    "dist": 0.3076923
+   },
+   {
+    "oc_id": 19539,
+    "name": "The Wild Age",
+    "dist": 0.7
+   }
+  ],
+  "checked": "2026-12-27T11:08:59+00:00"
  }
 }

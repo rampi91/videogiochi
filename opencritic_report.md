@@ -2,7 +2,7 @@
 
 Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i candidati, comunicalo a Claude con l'ID OpenCritic.
 
-## Nessun risultato (155)
+## Nessun risultato (167)
 
 - **2 Dreams** (anno 2014)
     - Dreams (?), ID OpenCritic 8786, distanza 0.22222221
@@ -624,8 +624,56 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Reshine (?), ID OpenCritic 21809, distanza 0.6923077
     - Rise & Shine (?), ID OpenCritic 3772, distanza 0.6666666
     - Sine (?), ID OpenCritic 13416, distanza 0.72727275
+- **SimCity 3000** (anno 1999)
+    - DEATHPIT 3000 (?), ID OpenCritic 5315, distanza 0.77272725
+    - Ghost Grab 3000 (?), ID OpenCritic 9717, distanza 0.7826087
+    - Silicon City (?), ID OpenCritic 15117, distanza 0.7619048
+- **SimCity BuildIt** (anno 2014)
+    - Kity Builder (?), ID OpenCritic 18759, distanza 0.6818182
+    - Urbek City Builder (?), ID OpenCritic 13499, distanza 0.7037037
+    - Bus Simulator: City Ride (?), ID OpenCritic 13859, distanza 0.75
+- **SimCity Societies** (anno 2007)
+    - Big City Stories (?), ID OpenCritic 3205, distanza 0.78571427
+    - The Unholy Society (?), ID OpenCritic 9216, distanza 0.7586207
+    - The Sims 4: City Living (?), ID OpenCritic 3537, distanza 0.8235294
+- **Sky: Figli della Luce** (anno 2019)
+    - Sky of Destruction (?), ID OpenCritic 19206, distanza 0.8235294
+    - Filthy Lucre (?), ID OpenCritic 3251, distanza 0.8275862
+    - Delta Force (?), ID OpenCritic 17914, distanza 0.82142854
+- **Smash Hit** (anno 2014)
+    - Smash it Wild (?), ID OpenCritic 20478, distanza 0.58823526
+    - Smash Hit Plunder (?), ID OpenCritic 6786, distanza 0.44444442
+    - Smash Derby (?), ID OpenCritic 1928, distanza 0.625
+- **Stealth Inc: A Clone in the Dark** (anno 2013)
+    - Alone in the Dark (?), ID OpenCritic 15733, distanza 0.5
+    - Alone in the Dark (2024) (?), ID OpenCritic 16050, distanza 0.5675676
+    - Stealth Inc 2: A Game of Clones (?), ID OpenCritic 51, distanza 0.54761904
+- **Stranger Cases** (anno 2018)
+    - Strange Creatures (?), ID OpenCritic 10087, distanza 0.625
+    - Strange Brigade (?), ID OpenCritic 6212, distanza 0.7083334
+    - Strange Antiquities (?), ID OpenCritic 19072, distanza 0.7037037
+- **Super Dangerous Dungeons** (anno 2015)
+    - Super Dungeon Bros (?), ID OpenCritic 1647, distanza 0.55172414
+    - Super Dungeon Boy (?), ID OpenCritic 5368, distanza 0.53571427
+    - Dangerous Golf (?), ID OpenCritic 2780, distanza 0.64285713
+- **Super Mario Run** (anno 2016)
+    - Super Mario RPG (?), ID OpenCritic 15131, distanza 0.31578946
+    - Super Mario Maker (?), ID OpenCritic 1521, distanza 0.36842108
+    - Super Mario Party (?), ID OpenCritic 6224, distanza 0.45454544
+- **Super Space Club** (anno 2023)
+    - Super Space Pug (?), ID OpenCritic 2919, distanza 0.45
+    - Super Cloudbuilt (?), ID OpenCritic 4615, distanza 0.68
+    - Curved Space (?), ID OpenCritic 11417, distanza 0.6818182
+- **Sword & Sworcery** (anno 2011)
+    - Swag and Sorcery (?), ID OpenCritic 7762, distanza 0.45
+    - Swords and Sorcery - Underworld (?), ID OpenCritic 2232, distanza 0.51724136
+    - Sword and Fairy 6 (?), ID OpenCritic 7615, distanza 0.5
+- **The Birdcage** (anno 2018)
+    - The Bridge (?), ID OpenCritic 1833, distanza 0.6666666
+    - BIRDCAGE (?), ID OpenCritic 19713, distanza 0.3076923
+    - The Wild Age (?), ID OpenCritic 19539, distanza 0.7
 
-## Da controllare (anno diverso o più risultati) (31)
+## Da controllare (anno diverso o più risultati) (33)
 
 - **Borderlands** (anno 2009)
     - Borderlands 3 (2019), ID OpenCritic 7656, distanza 0.14285713
@@ -702,5 +750,9 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Samorost 3 (2016), ID OpenCritic 2373, distanza 0.3076923
 - **Samorost 2** (anno 2005)
     - Samorost 3 (2016), ID OpenCritic 2373, distanza 0.3076923
+- **Super Mario Kart** (anno 1992)
+    - Super Mario Party (2018), ID OpenCritic 6224, distanza 0.40909094
+- **Super Mario World** (anno 1990)
+    - Super Mario 3D World (2013), ID OpenCritic 753, distanza 0.14285713
 
-Riepilogo: voti trovati 115, abbinati senza voto 12, ancora da cercare 81. Richieste oggi: 40 (ricerche 24). Fermato: budget giornaliero esaurito.
+Riepilogo: voti trovati 124, abbinati senza voto 13, ancora da cercare 57. Richieste oggi: 36 (ricerche 24). Fermato: budget giornaliero esaurito.
