@@ -5121,5 +5121,303 @@
    }
   ],
   "checked": "2026-12-27T11:08:59+00:00"
+ },
+ "The Bridge": {
+  "status": "ok",
+  "oc_id": 1833,
+  "name": "The Bridge",
+  "year": 2013,
+  "score": 73,
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Captain": {
+  "status": "ok",
+  "oc_id": 14151,
+  "name": "The Captain",
+  "year": 2021,
+  "score": null,
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Cave": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 149,
+    "name": "The Crew",
+    "dist": 0.6153846
+   },
+   {
+    "oc_id": 3443,
+    "name": "The Hive",
+    "dist": 0.6153846
+   },
+   {
+    "oc_id": 16089,
+    "name": "The Cub",
+    "dist": 0.5833334
+   }
+  ],
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Darkside Detective: A Fumble in the Dark": {
+  "status": "ok",
+  "oc_id": 11221,
+  "name": "The Darkside Detective: A Fumble in the Dark",
+  "year": 2021,
+  "score": 81,
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The End is Nigh": {
+  "status": "ok",
+  "oc_id": 4587,
+  "name": "The End Is Nigh",
+  "year": 2017,
+  "score": 82,
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Forest Quartet": {
+  "status": "ok",
+  "oc_id": 14109,
+  "name": "The Forest Quartet",
+  "year": 2022,
+  "score": 74,
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Frostrune": {
+  "status": "ok",
+  "oc_id": 3896,
+  "name": "The Frostrune",
+  "year": 2017,
+  "score": null,
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Gardens Between": {
+  "status": "ok",
+  "oc_id": 6580,
+  "name": "The Gardens Between",
+  "year": 2018,
+  "score": 79,
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Invincible": {
+  "status": "ok",
+  "oc_id": 15764,
+  "name": "The Invincible",
+  "year": 2023,
+  "score": 73,
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Last Stand: Aftermath": {
+  "status": "ok",
+  "oc_id": 12337,
+  "name": "The Last Stand: Aftermath",
+  "year": 2021,
+  "score": 78,
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Last of Us": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 13283,
+    "name": "The Last of Us Part I",
+    "dist": 0.3181818
+   },
+   {
+    "oc_id": 8351,
+    "name": "The Last of Us Part II",
+    "dist": 0.34782606
+   },
+   {
+    "oc_id": 13828,
+    "name": "The Last Oricru",
+    "dist": 0.52380955
+   }
+  ],
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Legend of Zelda: Link’s Awakening DX": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 7871,
+    "name": "The Legend of Zelda: Link's Awakening",
+    "year": 2019,
+    "dist": 0.19512194,
+    "score": 87
+   }
+  ],
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Librarian": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 18224,
+    "name": "The Zebra-Man!",
+    "dist": 0.72727275
+   },
+   {
+    "oc_id": 14668,
+    "name": "The Library of Babel",
+    "dist": 0.6
+   },
+   {
+    "oc_id": 1524,
+    "name": "The Last Guardian",
+    "dist": 0.72
+   }
+  ],
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Mooseman": {
+  "status": "ok",
+  "oc_id": 6359,
+  "name": "The Mooseman",
+  "year": 2017,
+  "score": 71,
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Sandbox": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 12170,
+    "name": "The Sundew",
+    "dist": 0.7222222
+   },
+   {
+    "oc_id": 9584,
+    "name": "Push the Box",
+    "dist": 0.68421054
+   },
+   {
+    "oc_id": 10960,
+    "name": "The Shore",
+    "dist": 0.7058823
+   }
+  ],
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Silent Age": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 3774,
+    "name": "The Silent Age",
+    "year": 2015,
+    "dist": 0,
+    "score": null
+   }
+  ],
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Stone of Madness": {
+  "status": "ok",
+  "oc_id": 18041,
+  "name": "The Stone of Madness",
+  "year": 2025,
+  "score": 72,
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Supper": {
+  "status": "ok",
+  "oc_id": 10190,
+  "name": "The Supper",
+  "year": 2020,
+  "score": null,
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Trail": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 14034,
+    "name": "The Oregon Trail",
+    "dist": 0.4375
+   },
+   {
+    "oc_id": 16726,
+    "name": "Paper Trail",
+    "dist": 0.6
+   },
+   {
+    "oc_id": 20821,
+    "name": "The Caribou Trail",
+    "dist": 0.4705882
+   }
+  ],
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Vanishing of Ethan Carter": {
+  "status": "ok",
+  "oc_id": 629,
+  "name": "The Vanishing of Ethan Carter",
+  "year": 2014,
+  "score": 79,
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "The Witness": {
+  "status": "ok",
+  "oc_id": 1557,
+  "name": "The Witness",
+  "year": 2016,
+  "score": 86,
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "Through Abandoned": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 18546,
+    "name": "The Abandoned Planet",
+    "dist": 0.5555556
+   },
+   {
+    "oc_id": 9559,
+    "name": "Troubleshooter: Abandoned Children",
+    "dist": 0.7
+   },
+   {
+    "oc_id": 3459,
+    "name": "Through the Woods",
+    "dist": 0.6923077
+   }
+  ],
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "Ticket to Ride": {
+  "status": "dubbio",
+  "candidates": [
+   {
+    "oc_id": 9510,
+    "name": "Ticket to Ride",
+    "year": 2012,
+    "dist": 0,
+    "score": null
+   }
+  ],
+  "checked": "2026-12-28T13:02:23+00:00"
+ },
+ "Tiny Thief": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 15042,
+    "name": "Tiny Thor",
+    "dist": 0.53846157
+   },
+   {
+    "oc_id": 285,
+    "name": "Thief",
+    "dist": 0.39999998
+   },
+   {
+    "oc_id": 6645,
+    "name": "Witch Thief",
+    "dist": 0.625
+   }
+  ],
+  "checked": "2026-12-28T13:02:23+00:00"
  }
 }

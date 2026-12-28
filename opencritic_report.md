@@ -2,7 +2,7 @@
 
 Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i candidati, comunicalo a Claude con l'ID OpenCritic.
 
-## Nessun risultato (167)
+## Nessun risultato (174)
 
 - **2 Dreams** (anno 2014)
     - Dreams (?), ID OpenCritic 8786, distanza 0.22222221
@@ -672,8 +672,36 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - The Bridge (?), ID OpenCritic 1833, distanza 0.6666666
     - BIRDCAGE (?), ID OpenCritic 19713, distanza 0.3076923
     - The Wild Age (?), ID OpenCritic 19539, distanza 0.7
+- **The Cave** (anno 2013)
+    - The Crew (?), ID OpenCritic 149, distanza 0.6153846
+    - The Hive (?), ID OpenCritic 3443, distanza 0.6153846
+    - The Cub (?), ID OpenCritic 16089, distanza 0.5833334
+- **The Last of Us** (anno 2013)
+    - The Last of Us Part I (?), ID OpenCritic 13283, distanza 0.3181818
+    - The Last of Us Part II (?), ID OpenCritic 8351, distanza 0.34782606
+    - The Last Oricru (?), ID OpenCritic 13828, distanza 0.52380955
+- **The Librarian** (anno 2020)
+    - The Zebra-Man! (?), ID OpenCritic 18224, distanza 0.72727275
+    - The Library of Babel (?), ID OpenCritic 14668, distanza 0.6
+    - The Last Guardian (?), ID OpenCritic 1524, distanza 0.72
+- **The Sandbox** (anno 2012)
+    - The Sundew (?), ID OpenCritic 12170, distanza 0.7222222
+    - Push the Box (?), ID OpenCritic 9584, distanza 0.68421054
+    - The Shore (?), ID OpenCritic 10960, distanza 0.7058823
+- **The Trail** (anno 2016)
+    - The Oregon Trail (?), ID OpenCritic 14034, distanza 0.4375
+    - Paper Trail (?), ID OpenCritic 16726, distanza 0.6
+    - The Caribou Trail (?), ID OpenCritic 20821, distanza 0.4705882
+- **Through Abandoned** (anno 2018)
+    - The Abandoned Planet (?), ID OpenCritic 18546, distanza 0.5555556
+    - Troubleshooter: Abandoned Children (?), ID OpenCritic 9559, distanza 0.7
+    - Through the Woods (?), ID OpenCritic 3459, distanza 0.6923077
+- **Tiny Thief** (anno 2013)
+    - Tiny Thor (?), ID OpenCritic 15042, distanza 0.53846157
+    - Thief (?), ID OpenCritic 285, distanza 0.39999998
+    - Witch Thief (?), ID OpenCritic 6645, distanza 0.625
 
-## Da controllare (anno diverso o più risultati) (33)
+## Da controllare (anno diverso o più risultati) (36)
 
 - **Borderlands** (anno 2009)
     - Borderlands 3 (2019), ID OpenCritic 7656, distanza 0.14285713
@@ -754,5 +782,11 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Super Mario Party (2018), ID OpenCritic 6224, distanza 0.40909094
 - **Super Mario World** (anno 1990)
     - Super Mario 3D World (2013), ID OpenCritic 753, distanza 0.14285713
+- **The Legend of Zelda: Link’s Awakening DX** (anno 1993)
+    - The Legend of Zelda: Link's Awakening (2019), ID OpenCritic 7871, distanza 0.19512194
+- **The Silent Age** (anno 2012)
+    - The Silent Age (2015), ID OpenCritic 3774, distanza 0
+- **Ticket to Ride** (anno 2004)
+    - Ticket to Ride (2012), ID OpenCritic 9510, distanza 0
 
-Riepilogo: voti trovati 124, abbinati senza voto 13, ancora da cercare 57. Richieste oggi: 36 (ricerche 24). Fermato: budget giornaliero esaurito.
+Riepilogo: voti trovati 135, abbinati senza voto 16, ancora da cercare 33. Richieste oggi: 41 (ricerche 24). Fermato: budget giornaliero esaurito.
