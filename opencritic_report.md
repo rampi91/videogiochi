@@ -2,7 +2,7 @@
 
 Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i candidati, comunicalo a Claude con l'ID OpenCritic.
 
-## Nessun risultato (174)
+## Nessun risultato (186)
 
 - **2 Dreams** (anno 2014)
     - Dreams (?), ID OpenCritic 8786, distanza 0.22222221
@@ -700,8 +700,56 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Tiny Thor (?), ID OpenCritic 15042, distanza 0.53846157
     - Thief (?), ID OpenCritic 285, distanza 0.39999998
     - Witch Thief (?), ID OpenCritic 6645, distanza 0.625
+- **Tom Clancy’s Ghost Recon Advanced Warfighter 2** (anno 2007)
+    - Tom Clancy's Ghost Recon: Breakpoint - Red Patriot (?), ID OpenCritic 10159, distanza 0.66176474
+    - Tom Clancy's Ghost Recon: Wildlands (?), ID OpenCritic 2870, distanza 0.58928573
+    - Tom Clancy's Ghost Recon: Wildlands - Fallen Ghosts (?), ID OpenCritic 4543, distanza 0.6461538
+- **Tomb Raider II** (anno 1997)
+    - Tomb Raider (?), ID OpenCritic 291, distanza 0.19999999
+    - Tomb Raider I-III Remastered (?), ID OpenCritic 15618, distanza 0.44444442
+    - Tomb Raider IV-VI Remastered (?), ID OpenCritic 17745, distanza 0.56666666
+- **Tomb Raider III** (anno 1998)
+    - Tomb Raider (?), ID OpenCritic 291, distanza 0.25
+    - Tomb Raider I-III Remastered (?), ID OpenCritic 15618, distanza 0.4074074
+    - Tomb Raider: Definitive Edition (?), ID OpenCritic 19742, distanza 0.64705884
+- **Tomb of the Mask** (anno 2016)
+    - Mask of the Rose (?), ID OpenCritic 15054, distanza 0.4285714
+    - Maid of the Dead (?), ID OpenCritic 21813, distanza 0.625
+    - Sigil of the Magi (?), ID OpenCritic 15581, distanza 0.64
+- **Triple Town** (anno 2010)
+    - Thief Town (?), ID OpenCritic 1809, distanza 0.6875
+    - Triple Take (?), ID OpenCritic 13847, distanza 0.5333333
+    - Triple Pairing (?), ID OpenCritic 21418, distanza 0.6315789
+- **Trivia Crack** (anno 2013)
+    - Crack (?), ID OpenCritic 21675, distanza 0.53846157
+    - Droid Trivia (?), ID OpenCritic 13583, distanza 0.6315789
+    - The Crackpet Show (?), ID OpenCritic 14174, distanza 0.76
+- **Two Dots** (anno 2014)
+    - Twin Robots (?), ID OpenCritic 2980, distanza 0.7647059
+    - Twofold (?), ID OpenCritic 15957, distanza 0.78571427
+    - Dota 2 (?), ID OpenCritic 9753, distanza 0.7692308
+- **Virtual City Playground** (anno 2011)
+    - NBA Playgrounds (?), ID OpenCritic 4283, distanza 0.6666666
+    - Virtual Cottage (?), ID OpenCritic 10416, distanza 0.70967746
+    - Urban Trial Playground (?), ID OpenCritic 5843, distanza 0.6571429
+- **WARP** (anno 2012)
+    - Z-Warp (?), ID OpenCritic 12990, distanza 0.28571427
+    - Warpips (?), ID OpenCritic 13058, distanza 0.5555556
+    - Warplan (?), ID OpenCritic 8521, distanza 0.5555556
+- **Warcraft II: Tides of Darkness** (anno 1995)
+    - Draft of Darkness (?), ID OpenCritic 15406, distanza 0.53125
+    - Wave of Darkness (?), ID OpenCritic 2010, distanza 0.57575756
+    - Blade of Darkness (?), ID OpenCritic 12509, distanza 0.6666666
+- **WipEout HD** (anno 2008)
+    - Without a Dawn (?), ID OpenCritic 18537, distanza 0.8181818
+    - Without Within 3 (?), ID OpenCritic 6037, distanza 0.8
+    - Without Escape (?), ID OpenCritic 5985, distanza 0.8181818
+- **Words By Post** (anno 2011)
+    - Sixty Words by POWGI (?), ID OpenCritic 13355, distanza 0.5416666
+    - Fifty Words by POWGI (?), ID OpenCritic 8255, distanza 0.5416666
+    - Word Web by POWGI (?), ID OpenCritic 15547, distanza 0.5909091
 
-## Da controllare (anno diverso o più risultati) (36)
+## Da controllare (anno diverso o più risultati) (41)
 
 - **Borderlands** (anno 2009)
     - Borderlands 3 (2019), ID OpenCritic 7656, distanza 0.14285713
@@ -788,5 +836,15 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - The Silent Age (2015), ID OpenCritic 3774, distanza 0
 - **Ticket to Ride** (anno 2004)
     - Ticket to Ride (2012), ID OpenCritic 9510, distanza 0
+- **Tomb Raider I** (anno 1996)
+    - Tomb Raider (2013), ID OpenCritic 291, distanza 0.14285713
+- **Universe for Sale** (anno 2021)
+    - Universe For Sale (2023), ID OpenCritic 15923, distanza 0
+- **Unturned** (anno 2014)
+    - Unturned (2017), ID OpenCritic 10584, distanza 0
+- **What Never Was** (anno 2016)
+    - What Never Was (2019), ID OpenCritic 7159, distanza 0
+- **Wild Arms** (anno 1996)
+    - Wild Arms (2022), ID OpenCritic 13316, distanza 0
 
-Riepilogo: voti trovati 135, abbinati senza voto 16, ancora da cercare 33. Richieste oggi: 41 (ricerche 24). Fermato: budget giornaliero esaurito.
+Riepilogo: voti trovati 141, abbinati senza voto 17, ancora da cercare 9. Richieste oggi: 36 (ricerche 24). Fermato: budget giornaliero esaurito.
