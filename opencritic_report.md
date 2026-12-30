@@ -2,7 +2,7 @@
 
 Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i candidati, comunicalo a Claude con l'ID OpenCritic.
 
-## Nessun risultato (186)
+## Nessun risultato (193)
 
 - **2 Dreams** (anno 2014)
     - Dreams (?), ID OpenCritic 8786, distanza 0.22222221
@@ -748,6 +748,34 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
     - Sixty Words by POWGI (?), ID OpenCritic 13355, distanza 0.5416666
     - Fifty Words by POWGI (?), ID OpenCritic 8255, distanza 0.5416666
     - Word Web by POWGI (?), ID OpenCritic 15547, distanza 0.5909091
+- **World Cup 98** (anno 1998)
+    - Rugby World Cup 2015 (?), ID OpenCritic 1878, distanza 0.5833334
+    - Curling World Cup (?), ID OpenCritic 6472, distanza 0.4736842
+    - World War Z (?), ID OpenCritic 7513, distanza 0.6666666
+- **Worms World Party** (anno 2001)
+    - Word Party (?), ID OpenCritic 2132, distanza 0.4705882
+    - Zumba Fitness World Party (?), ID OpenCritic 1453, distanza 0.5862069
+    - Boo Party (?), ID OpenCritic 13910, distanza 0.68421054
+- **Yeah Bunny 2** (anno 2019)
+    - Tiny Bunny (?), ID OpenCritic 9357, distanza 0.64705884
+    - CODE Bunny (?), ID OpenCritic 17897, distanza 0.6666666
+    - Runny Bunny (?), ID OpenCritic 17980, distanza 0.625
+- **forma.8 GO** (anno 2017)
+    - Forma.8 (?), ID OpenCritic 1650, distanza 0.27272725
+    - Before I Go (?), ID OpenCritic 20295, distanza 0.78947365
+    - Platform 8 (?), ID OpenCritic 17766, distanza 0.7777778
+- **hocus** (anno 2015)
+    - HoloCure (?), ID OpenCritic 13312, distanza 0.75
+    - Horace (?), ID OpenCritic 8018, distanza 0.8181818
+    - Hob (?), ID OpenCritic 4911, distanza 0.75
+- **inFAMOUS** (anno 2009)
+    - Intravenous (?), ID OpenCritic 11860, distanza 0.7647059
+    - INFRA (?), ID OpenCritic 7265, distanza 0.75
+    - inFamous: Second Son (?), ID OpenCritic 278, distanza 0.5263158
+- **inFAMOUS 2** (anno 2011)
+    - Intravenous 2 (?), ID OpenCritic 17226, distanza 0.68421054
+    - Inferno 2 (?), ID OpenCritic 8305, distanza 0.6875
+    - inFamous: Second Son (?), ID OpenCritic 278, distanza 0.57142854
 
 ## Da controllare (anno diverso o più risultati) (41)
 
@@ -847,4 +875,4 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
 - **Wild Arms** (anno 1996)
     - Wild Arms (2022), ID OpenCritic 13316, distanza 0
 
-Riepilogo: voti trovati 141, abbinati senza voto 17, ancora da cercare 9. Richieste oggi: 36 (ricerche 24). Fermato: budget giornaliero esaurito.
+Riepilogo: voti trovati 144, abbinati senza voto 17, ancora da cercare 0. Richieste oggi: 13 (ricerche 10). 

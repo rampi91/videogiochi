@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:29:25+00:00",
+ "updated": "2026-12-30T11:51:26+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -1554,11 +1554,11 @@
      "Team Asobi"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coba3k.jpg",
-    "rating": 90.50372179786496,
-    "rating_count": 180,
+    "rating": 90.50267922596393,
+    "rating_count": 181,
     "critic_rating": 94.14285714285714,
     "critic_count": 7,
-    "total_rating": 92.32328947036105
+    "total_rating": 92.32276818441053
    },
    "rows": [
     {
@@ -1996,11 +1996,11 @@
      "Plausible Concept"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rg9.jpg",
-    "rating": 75.39749388925054,
-    "rating_count": 79,
+    "rating": 75.41929664832595,
+    "rating_count": 80,
     "critic_rating": 66.5,
     "critic_count": 2,
-    "total_rating": 70.94874694462527
+    "total_rating": 70.95964832416297
    },
    "rows": [
     {
@@ -2355,7 +2355,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qlk.jpg",
     "rating": 74.69591194623331,
-    "rating_count": 127,
+    "rating_count": 128,
     "critic_rating": 80.0,
     "critic_count": 3,
     "total_rating": 77.34795597311665
@@ -2558,7 +2558,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8r4w.jpg",
     "rating": 72.77145266708288,
-    "rating_count": 784,
+    "rating_count": 785,
     "critic_rating": 66.33333333333333,
     "critic_count": 15,
     "total_rating": 69.5523930002081
@@ -4823,11 +4823,11 @@
      "Extremely OK Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9dh.jpg",
-    "rating": 86.70519883090678,
-    "rating_count": 1497,
+    "rating": 86.7046960469434,
+    "rating_count": 1498,
     "critic_rating": 91.3,
     "critic_count": 10,
-    "total_rating": 89.00259941545339
+    "total_rating": 89.0023480234717
    },
    "rows": [
     {
@@ -5528,11 +5528,11 @@
      "Remedy Entertainment"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc64f.jpg",
-    "rating": 85.17250931726757,
-    "rating_count": 58,
+    "rating": 85.17476823100715,
+    "rating_count": 59,
     "critic_rating": 88.2,
     "critic_count": 5,
-    "total_rating": 86.68625465863379
+    "total_rating": 86.68738411550358
    },
    "rows": [
     {
@@ -6846,11 +6846,11 @@
      "CD Projekt RED"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaih8.jpg",
-    "rating": 83.36177319303442,
-    "rating_count": 1701,
+    "rating": 83.36023413973044,
+    "rating_count": 1702,
     "critic_rating": 75.23809523809524,
     "critic_count": 21,
-    "total_rating": 79.29993421556483
+    "total_rating": 79.29916468891284
    },
    "rows": [
     {
@@ -7929,7 +7929,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co28zt.jpg",
     "rating": 71.24581693065134,
-    "rating_count": 12,
+    "rating_count": 13,
     "critic_rating": null,
     "critic_count": null,
     "total_rating": 71.24581693065134
@@ -8498,7 +8498,7 @@
     "developers": [
      "Gameloft"
     ],
-    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6dth.jpg",
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe3j0.jpg",
     "rating": 57.09530534832761,
     "rating_count": 38,
     "critic_rating": 69.66666666666667,
@@ -9477,6 +9477,140 @@
    "opencritic_id": null
   },
   {
+   "title": "Dune: Awakening",
+   "Genere": [
+    "Survival",
+    "RPG"
+   ],
+   "Caratteristiche": [
+    "Open World",
+    "Multigiocatore"
+   ],
+   "Prospettiva": [
+    "Terza persona"
+   ],
+   "Ambientazione": "Fantascienza / deserto / Arrakis",
+   "Saga": "Dune",
+   "Anno": 2025,
+   "ID IGDB": null,
+   "igdb_id": 214394,
+   "igdb_match": "alta",
+   "igdb": {
+    "name": "Dune: Awakening",
+    "url": "https://www.igdb.com/games/dune-awakening",
+    "year": 2025,
+    "developers": [
+     "Funcom"
+    ],
+    "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobf3a.jpg",
+    "rating": 70.32010801566872,
+    "rating_count": 68,
+    "critic_rating": 87.66666666666667,
+    "critic_count": 6,
+    "total_rating": 78.9933873411677
+   },
+   "rows": [
+    {
+     "Libreria": [
+      "PlayStation Store"
+     ],
+     "Durata": null,
+     "Proprietà": "Non in possesso",
+     "Fine dello sconto": null,
+     "Copertina": null,
+     "Critica": null,
+     "Sconto": 0,
+     "Selezione": null,
+     "Prezzo di listino": 70,
+     "Supporto": [
+      "Digitale"
+     ],
+     "Piattaforma": [
+      "PS5"
+     ],
+     "Note": null,
+     "Dispositivo": [],
+     "Lista dei desideri": "Da valutare",
+     "Completamento": "Da iniziare",
+     "Ricerca": null,
+     "Edizione": [
+      "Deluxe"
+     ],
+     "Prezzo scontato": 70,
+     "Più versioni": true,
+     "Agenda": null,
+     "Trailer": null,
+     "Tipo": []
+    },
+    {
+     "Libreria": [
+      "PlayStation Store"
+     ],
+     "Durata": null,
+     "Proprietà": "Non in possesso",
+     "Fine dello sconto": "2027-01-09",
+     "Copertina": null,
+     "Critica": null,
+     "Sconto": 30,
+     "Selezione": null,
+     "Prezzo di listino": 50,
+     "Supporto": [
+      "Digitale"
+     ],
+     "Piattaforma": [
+      "PS5"
+     ],
+     "Note": null,
+     "Dispositivo": [],
+     "Lista dei desideri": "Da valutare",
+     "Completamento": "Da iniziare",
+     "Ricerca": null,
+     "Edizione": [
+      "Standard"
+     ],
+     "Prezzo scontato": 35,
+     "Più versioni": true,
+     "Agenda": null,
+     "Trailer": null,
+     "Tipo": []
+    },
+    {
+     "Libreria": [
+      "PlayStation Store"
+     ],
+     "Durata": null,
+     "Proprietà": "Non in possesso",
+     "Fine dello sconto": "2027-01-09",
+     "Copertina": null,
+     "Critica": null,
+     "Sconto": 30,
+     "Selezione": null,
+     "Prezzo di listino": 90,
+     "Supporto": [
+      "Digitale"
+     ],
+     "Piattaforma": [
+      "PS5"
+     ],
+     "Note": null,
+     "Dispositivo": [],
+     "Lista dei desideri": "Da valutare",
+     "Completamento": "Da iniziare",
+     "Ricerca": null,
+     "Edizione": [
+      "Ultimate"
+     ],
+     "Prezzo scontato": 63,
+     "Più versioni": true,
+     "Agenda": null,
+     "Trailer": null,
+     "Tipo": []
+    }
+   ],
+   "critica": 80,
+   "opencritic_id": 18178
+  },
+  {
    "title": "EA SPORTS FC Mobile",
    "Genere": [
     "Sport",
@@ -10247,11 +10381,11 @@
      "Bethesda Game Studios"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ycw.jpg",
-    "rating": 83.31392699251296,
-    "rating_count": 1794,
+    "rating": 83.3138067555435,
+    "rating_count": 1795,
     "critic_rating": 89.1,
     "critic_count": 10,
-    "total_rating": 86.20696349625648
+    "total_rating": 86.20690337777174
    },
    "rows": [
     {
@@ -12677,11 +12811,11 @@
      "Campo Santo"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1ts.jpg",
-    "rating": 78.79135301061056,
-    "rating_count": 1211,
+    "rating": 78.7916682038025,
+    "rating_count": 1213,
     "critic_rating": 79.27777777777777,
     "critic_count": 18,
-    "total_rating": 79.03456539419417
+    "total_rating": 79.03472299079013
    },
    "rows": [
     {
@@ -13098,8 +13232,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 77,
+   "opencritic_id": 1650
   },
   {
    "title": "forma.8 GO",
@@ -14522,11 +14656,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 95.11064709634405,
-    "rating_count": 464,
+    "rating": 95.11254967594678,
+    "rating_count": 466,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 95.88865688150537
+    "total_rating": 95.88960817130672
    },
    "rows": [
     {
@@ -15537,11 +15671,11 @@
      "Quantic Dream"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaajv.jpg",
-    "rating": 81.39451235347366,
-    "rating_count": 1146,
+    "rating": 81.39462372506978,
+    "rating_count": 1147,
     "critic_rating": 80.25,
     "critic_count": 10,
-    "total_rating": 80.82225617673683
+    "total_rating": 80.82231186253489
    },
    "rows": [
     {
@@ -17952,11 +18086,11 @@
      "ThatGameCompany"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9lk.jpg",
-    "rating": 85.43814273824238,
-    "rating_count": 1195,
+    "rating": 85.40007888254996,
+    "rating_count": 1197,
     "critic_rating": 93.85714285714286,
     "critic_count": 14,
-    "total_rating": 89.64764279769261
+    "total_rating": 89.62861086984641
    },
    "rows": [
     {
@@ -19704,11 +19838,11 @@
      "Playdead"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qrs.jpg",
-    "rating": 80.93863988725454,
-    "rating_count": 1640,
+    "rating": 80.93848478091707,
+    "rating_count": 1642,
     "critic_rating": 84.0,
     "critic_count": 10,
-    "total_rating": 82.46931994362727
+    "total_rating": 82.46924239045853
    },
    "rows": [
     {
@@ -21075,11 +21209,11 @@
      "Insomniac Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobg1k.jpg",
-    "rating": 84.48508891044156,
-    "rating_count": 401,
+    "rating": 84.47193367870833,
+    "rating_count": 402,
     "critic_rating": 82.33333333333333,
     "critic_count": 12,
-    "total_rating": 83.40921112188744
+    "total_rating": 83.40263350602083
    },
    "rows": [
     {
@@ -23466,11 +23600,11 @@
      "Nomada Studio"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8x5c.jpg",
-    "rating": 82.86087033060211,
-    "rating_count": 69,
+    "rating": 82.85987051989483,
+    "rating_count": 70,
     "critic_rating": 92.5,
     "critic_count": 2,
-    "total_rating": 87.68043516530105
+    "total_rating": 87.67993525994741
    },
    "rows": [
     {
@@ -24885,11 +25019,11 @@
      "Mobius Digital"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65ac.jpg",
-    "rating": 89.52544766306603,
-    "rating_count": 907,
+    "rating": 89.46603277366478,
+    "rating_count": 908,
     "critic_rating": 84.71428571428571,
     "critic_count": 7,
-    "total_rating": 87.11986668867587
+    "total_rating": 87.09015924397525
    },
    "rows": [
     {
@@ -26381,11 +26515,11 @@
      "Wishfully"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc37i.jpg",
-    "rating": 71.71603351839228,
-    "rating_count": 15,
+    "rating": 71.7172216075368,
+    "rating_count": 16,
     "critic_rating": 90.0,
     "critic_count": 2,
-    "total_rating": 80.85801675919615
+    "total_rating": 80.8586108037684
    },
    "rows": [
     {
@@ -29742,7 +29876,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1o4e.jpg",
     "rating": 81.22997146110731,
-    "rating_count": 164,
+    "rating_count": 163,
     "critic_rating": 85.0,
     "critic_count": 1,
     "total_rating": 83.11498573055366
@@ -29876,7 +30010,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ufe.jpg",
     "rating": 66.13827979093902,
-    "rating_count": 24,
+    "rating_count": 23,
     "critic_rating": 66.66666666666667,
     "critic_count": 3,
     "total_rating": 66.40247322880285
@@ -31699,11 +31833,11 @@
      "Nintendo Entertainment Analysis & Development"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8lo8.jpg",
-    "rating": 91.68651928291638,
+    "rating": 91.68680822578972,
     "rating_count": 2075,
     "critic_rating": 100.0,
     "critic_count": 1,
-    "total_rating": 95.84325964145819
+    "total_rating": 95.84340411289486
    },
    "rows": [
     {
@@ -37157,8 +37291,8 @@
      "Tipo": []
     }
    ],
-   "critica": null,
-   "opencritic_id": null
+   "critica": 80,
+   "opencritic_id": 8506
   },
   {
    "title": "Yeah Bunny 2",

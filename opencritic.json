@@ -5792,5 +5792,176 @@
    }
   ],
   "checked": "2026-12-29T12:29:32+00:00"
+ },
+ "Dune: Awakening": {
+  "status": "ok",
+  "oc_id": 18178,
+  "name": "Dune: Awakening",
+  "year": 2025,
+  "score": 80,
+  "checked": "2026-12-30T11:51:32+00:00"
+ },
+ "World Cup 98": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 1878,
+    "name": "Rugby World Cup 2015",
+    "dist": 0.5833334
+   },
+   {
+    "oc_id": 6472,
+    "name": "Curling World Cup",
+    "dist": 0.4736842
+   },
+   {
+    "oc_id": 7513,
+    "name": "World War Z",
+    "dist": 0.6666666
+   }
+  ],
+  "checked": "2026-12-30T11:51:32+00:00"
+ },
+ "Worms World Party": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 2132,
+    "name": "Word Party",
+    "dist": 0.4705882
+   },
+   {
+    "oc_id": 1453,
+    "name": "Zumba Fitness World Party",
+    "dist": 0.5862069
+   },
+   {
+    "oc_id": 13910,
+    "name": "Boo Party",
+    "dist": 0.68421054
+   }
+  ],
+  "checked": "2026-12-30T11:51:32+00:00"
+ },
+ "Worse Than Death": {
+  "status": "ok",
+  "oc_id": 8506,
+  "name": "Worse Than Death",
+  "year": 2019,
+  "score": 80,
+  "checked": "2026-12-30T11:51:32+00:00"
+ },
+ "Yeah Bunny 2": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 9357,
+    "name": "Tiny Bunny",
+    "dist": 0.64705884
+   },
+   {
+    "oc_id": 17897,
+    "name": "CODE Bunny",
+    "dist": 0.6666666
+   },
+   {
+    "oc_id": 17980,
+    "name": "Runny Bunny",
+    "dist": 0.625
+   }
+  ],
+  "checked": "2026-12-30T11:51:32+00:00"
+ },
+ "forma.8": {
+  "status": "ok",
+  "oc_id": 1650,
+  "name": "Forma.8",
+  "year": 2017,
+  "score": 77,
+  "checked": "2026-12-30T11:51:32+00:00"
+ },
+ "forma.8 GO": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 1650,
+    "name": "Forma.8",
+    "dist": 0.27272725
+   },
+   {
+    "oc_id": 20295,
+    "name": "Before I Go",
+    "dist": 0.78947365
+   },
+   {
+    "oc_id": 17766,
+    "name": "Platform 8",
+    "dist": 0.7777778
+   }
+  ],
+  "checked": "2026-12-30T11:51:32+00:00"
+ },
+ "hocus": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 13312,
+    "name": "HoloCure",
+    "dist": 0.75
+   },
+   {
+    "oc_id": 8018,
+    "name": "Horace",
+    "dist": 0.8181818
+   },
+   {
+    "oc_id": 4911,
+    "name": "Hob",
+    "dist": 0.75
+   }
+  ],
+  "checked": "2026-12-30T11:51:32+00:00"
+ },
+ "inFAMOUS": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 11860,
+    "name": "Intravenous",
+    "dist": 0.7647059
+   },
+   {
+    "oc_id": 7265,
+    "name": "INFRA",
+    "dist": 0.75
+   },
+   {
+    "oc_id": 278,
+    "name": "inFamous: Second Son",
+    "dist": 0.5263158
+   }
+  ],
+  "checked": "2026-12-30T11:51:32+00:00"
+ },
+ "inFAMOUS 2": {
+  "status": "nessuna",
+  "candidates": [
+   {
+    "oc_id": 17226,
+    "name": "Intravenous 2",
+    "dist": 0.68421054
+   },
+   {
+    "oc_id": 8305,
+    "name": "Inferno 2",
+    "dist": 0.6875
+   },
+   {
+    "oc_id": 278,
+    "name": "inFamous: Second Son",
+    "dist": 0.57142854
+   }
+  ],
+  "checked": "2026-12-30T11:51:32+00:00"
  }
 }

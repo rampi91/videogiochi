@@ -157,7 +157,7 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 
 - **Peak** → Peak (2025), tipo Main Game, ID 349524 https://www.igdb.com/games/peak--1
 
-## Fiducia alta (titoli senza ID in Notion) (13)
+## Fiducia alta (titoli senza ID in Notion) (14)
 
 - **Cart Life** → Cart Life (2010), tipo Main Game, ID 50179 https://www.igdb.com/games/cart-life
     1. Cart Life (2010), tipo Main Game, piattaforme PC, ID 50179 https://www.igdb.com/games/cart-life
@@ -191,6 +191,12 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
     3. Dead Cells: Fatal Falls (2021), tipo DLC, piattaforme Series X|S, PS4, Linux, Android, PC, iOS, PS5, Mac, XONE, Switch, ID 142877 https://www.igdb.com/games/dead-cells-fatal-falls
     4. Dead Cells: The Bad Seed (2020), tipo DLC, piattaforme Series X|S, PS4, Linux, Android, PC, iOS, PS5, Mac, XONE, Switch, ID 127256 https://www.igdb.com/games/dead-cells-the-bad-seed
     5. BlazBlue: Entropy Effect x Dead Cells (2025), tipo Update, piattaforme Android, PC, iOS, Mac, ID 339611 https://www.igdb.com/games/blazblue-entropy-effect-x-dead-cells
+- **Dune: Awakening** → Dune: Awakening (2025), tipo Main Game, ID 214394 https://www.igdb.com/games/dune-awakening
+    1. Dune: Awakening (2025), tipo Main Game, piattaforme Series X|S, PC, PS5, ID 214394 https://www.igdb.com/games/dune-awakening
+    2. Dune: Awakening - Dune Film Stillsuit (2025), tipo Pack / Addon, piattaforme Series X|S, PC, PS5, ID 359688 https://www.igdb.com/games/dune-awakening-dune-film-stillsuit
+    3. Dune: Awakening - Chapter 2 (2025), tipo Update, piattaforme PC, ID 362059 https://www.igdb.com/games/dune-awakening-chapter-2
+    4. Dune: Awakening - The Lost Harvest (2025), tipo DLC, piattaforme Series X|S, PC, PS5, ID 362058 https://www.igdb.com/games/dune-awakening-the-lost-harvest
+    5. Dune: Awakening - Filmic Archive (2026), tipo Pack / Addon, piattaforme Series X|S, PC, PS5, ID 415291 https://www.igdb.com/games/dune-awakening-filmic-archive
 - **Final Fantasy VII** → Final Fantasy VII (1997), tipo Main Game, ID 393025 https://www.igdb.com/games/final-fantasy-vii--12
     1. Final Fantasy VII (1997), tipo Main Game, piattaforme PS1, ID 393025 https://www.igdb.com/games/final-fantasy-vii--12
     2. Final Fantasy VII (2005), tipo Main Game, piattaforme famicom, ID 2406 https://www.igdb.com/games/final-fantasy-vii--1
@@ -253,4 +259,4 @@ Controlla i giochi con fiducia media o bassa e quelli senza abbinamento. Se l'ID
 ## Gruppo G: ID non trovato su IGDB (refuso?) (0)
 
 
-Riepilogo: alta 13, media 1, bassa 29, nessuna 22, da Notion 457.
+Riepilogo: alta 14, media 1, bassa 29, nessuna 22, da Notion 457.

@@ -3595,5 +3595,56 @@
    }
   ],
   "v": 4
+ },
+ "Dune: Awakening": {
+  "igdb_id": 214394,
+  "name": "Dune: Awakening",
+  "year": 2025,
+  "confidence": "alta",
+  "url": "https://www.igdb.com/games/dune-awakening",
+  "type": "Main Game",
+  "candidates": [
+   {
+    "igdb_id": 214394,
+    "name": "Dune: Awakening",
+    "year": 2025,
+    "url": "https://www.igdb.com/games/dune-awakening",
+    "type": "Main Game",
+    "platforms": "Series X|S, PC, PS5"
+   },
+   {
+    "igdb_id": 359688,
+    "name": "Dune: Awakening - Dune Film Stillsuit",
+    "year": 2025,
+    "url": "https://www.igdb.com/games/dune-awakening-dune-film-stillsuit",
+    "type": "Pack / Addon",
+    "platforms": "Series X|S, PC, PS5"
+   },
+   {
+    "igdb_id": 362059,
+    "name": "Dune: Awakening - Chapter 2",
+    "year": 2025,
+    "url": "https://www.igdb.com/games/dune-awakening-chapter-2",
+    "type": "Update",
+    "platforms": "PC"
+   },
+   {
+    "igdb_id": 362058,
+    "name": "Dune: Awakening - The Lost Harvest",
+    "year": 2025,
+    "url": "https://www.igdb.com/games/dune-awakening-the-lost-harvest",
+    "type": "DLC",
+    "platforms": "Series X|S, PC, PS5"
+   },
+   {
+    "igdb_id": 415291,
+    "name": "Dune: Awakening - Filmic Archive",
+    "year": 2026,
+    "url": "https://www.igdb.com/games/dune-awakening-filmic-archive",
+    "type": "Pack / Addon",
+    "platforms": "Series X|S, PC, PS5"
+   }
+  ],
+  "v": 4
  }
 }
