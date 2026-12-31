@@ -875,4 +875,4 @@ Giochi senza risultato o con abbinamento dubbio. Se il gioco giusto c'è tra i c
 - **Wild Arms** (anno 1996)
     - Wild Arms (2022), ID OpenCritic 13316, distanza 0
 
-Riepilogo: voti trovati 144, abbinati senza voto 17, ancora da cercare 0. Richieste oggi: 13 (ricerche 10). 
+Riepilogo: voti trovati 144, abbinati senza voto 17, ancora da cercare 0. Richieste oggi: 0 (ricerche 0). 
