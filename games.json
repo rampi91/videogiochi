@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:17:44+00:00",
+ "updated": "2027-01-01T12:46:51+00:00",
  "games": [
   {
    "title": "2 Dreams",
@@ -1724,11 +1724,11 @@
      "Massive Entertainment"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9oe3.jpg",
-    "rating": 73.1383193514568,
+    "rating": 73.1474379821278,
     "rating_count": 62,
     "critic_rating": 73.33333333333333,
     "critic_count": 6,
-    "total_rating": 73.23582634239506
+    "total_rating": 73.24038565773057
    },
    "rows": [
     {
@@ -2557,11 +2557,11 @@
      "Quantic Dream"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8r4w.jpg",
-    "rating": 72.77145266708288,
+    "rating": 72.77129315153101,
     "rating_count": 785,
     "critic_rating": 66.33333333333333,
     "critic_count": 15,
-    "total_rating": 69.5523930002081
+    "total_rating": 69.55231324243218
    },
    "rows": [
     {
@@ -2690,11 +2690,11 @@
      "2K Australia"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mli.jpg",
-    "rating": 86.7087167174252,
-    "rating_count": 3269,
+    "rating": 86.70881871166971,
+    "rating_count": 3270,
     "critic_rating": 92.625,
     "critic_count": 8,
-    "total_rating": 89.6668583587126
+    "total_rating": 89.66690935583486
    },
    "rows": [
     {
@@ -5274,7 +5274,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4v2z.jpg",
     "rating": 83.30122133799122,
-    "rating_count": 158,
+    "rating_count": 159,
     "critic_rating": 89.0,
     "critic_count": 5,
     "total_rating": 86.15061066899561
@@ -6652,11 +6652,11 @@
      "Massive Monster"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobbwj.jpg",
-    "rating": 80.4043771047902,
-    "rating_count": 259,
+    "rating": 80.40224360006843,
+    "rating_count": 260,
     "critic_rating": 88.83333333333333,
     "critic_count": 6,
-    "total_rating": 84.61885521906177
+    "total_rating": 84.61778846670089
    },
    "rows": [
     {
@@ -10252,11 +10252,11 @@
      "Nintendo Entertainment Analysis & Development"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6ufz.jpg",
-    "rating": 76.89827546189059,
-    "rating_count": 193,
+    "rating": 76.89541248893957,
+    "rating_count": 194,
     "critic_rating": 80.0,
     "critic_count": 1,
-    "total_rating": 78.4491377309453
+    "total_rating": 78.44770624446979
    },
    "rows": [
     {
@@ -10659,11 +10659,11 @@
      "Ubisoft Montreal"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vpd.jpg",
-    "rating": 83.4660369786929,
-    "rating_count": 2259,
+    "rating": 83.46584652650172,
+    "rating_count": 2260,
     "critic_rating": 89.53333333333333,
     "critic_count": 15,
-    "total_rating": 86.49968515601311
+    "total_rating": 86.49958992991753
    },
    "rows": [
     {
@@ -12811,11 +12811,11 @@
      "Campo Santo"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1ts.jpg",
-    "rating": 78.7916682038025,
-    "rating_count": 1213,
+    "rating": 78.79133174907145,
+    "rating_count": 1214,
     "critic_rating": 79.27777777777777,
     "critic_count": 18,
-    "total_rating": 79.03472299079013
+    "total_rating": 79.03455476342461
    },
    "rows": [
     {
@@ -14343,11 +14343,11 @@
      "DMA Design"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lb0.jpg",
-    "rating": 74.94158694003433,
-    "rating_count": 512,
+    "rating": 74.94956029246302,
+    "rating_count": 514,
     "critic_rating": 80.0,
     "critic_count": 1,
-    "total_rating": 77.47079347001716
+    "total_rating": 77.47478014623151
    },
    "rows": [
     {
@@ -14411,11 +14411,11 @@
      "DMA Design"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lb2.jpg",
-    "rating": 78.46501872512503,
-    "rating_count": 555,
+    "rating": 78.47083305941086,
+    "rating_count": 556,
     "critic_rating": 70.0,
     "critic_count": 1,
-    "total_rating": 74.23250936256252
+    "total_rating": 74.23541652970543
    },
    "rows": [
     {
@@ -14550,11 +14550,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbd.jpg",
-    "rating": 89.54119246524895,
-    "rating_count": 6110,
+    "rating": 89.54137565077889,
+    "rating_count": 6112,
     "critic_rating": 88.13793103448276,
     "critic_count": 27,
-    "total_rating": 88.83956174986585
+    "total_rating": 88.83965334263083
    },
    "rows": [
     {
@@ -14656,11 +14656,11 @@
      "Rockstar North"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.jpg",
-    "rating": 95.10949062384186,
-    "rating_count": 469,
+    "rating": 95.12027804654255,
+    "rating_count": 476,
     "critic_rating": 96.66666666666667,
     "critic_count": 3,
-    "total_rating": 95.88807864525427
+    "total_rating": 95.8934723566046
    },
    "rows": [
     {
@@ -16078,11 +16078,11 @@
      "Avalanche Software"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaav6.jpg",
-    "rating": 78.72093164974115,
+    "rating": 78.72112529996475,
     "rating_count": 718,
     "critic_rating": 84.88888888888889,
     "critic_count": 9,
-    "total_rating": 81.80491026931502
+    "total_rating": 81.80500709442683
    },
    "rows": [
     {
@@ -17294,11 +17294,11 @@
      "Playdead"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2fca.jpg",
-    "rating": 85.67599234775017,
-    "rating_count": 1666,
+    "rating": 85.67667226321994,
+    "rating_count": 1667,
     "critic_rating": 92.48717948717949,
     "critic_count": 39,
-    "total_rating": 89.08158591746482
+    "total_rating": 89.08192587519972
    },
    "rows": [
     {
@@ -18598,7 +18598,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9o2.jpg",
     "rating": 69.17749635723723,
-    "rating_count": 18,
+    "rating_count": 19,
     "critic_rating": null,
     "critic_count": null,
     "total_rating": 69.17749635723723
@@ -21209,11 +21209,11 @@
      "Insomniac Games"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobg1k.jpg",
-    "rating": 84.47193367870833,
+    "rating": 84.47226289526255,
     "rating_count": 402,
     "critic_rating": 82.33333333333333,
     "critic_count": 12,
-    "total_rating": 83.40263350602083
+    "total_rating": 83.40279811429794
    },
    "rows": [
     {
@@ -26721,11 +26721,11 @@
      "Capcom"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxnx.jpg",
-    "rating": 86.92772700362609,
-    "rating_count": 159,
+    "rating": 86.92016878036837,
+    "rating_count": 160,
     "critic_rating": 87.5,
     "critic_count": 6,
-    "total_rating": 87.21386350181305
+    "total_rating": 87.21008439018419
    },
    "rows": [
     {
@@ -27885,7 +27885,7 @@
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
     "rating": 93.32231832199832,
-    "rating_count": 4008,
+    "rating_count": 4009,
     "critic_rating": 94.05882352941177,
     "critic_count": 17,
     "total_rating": 93.69057092570505
@@ -31833,11 +31833,11 @@
      "Nintendo Entertainment Analysis & Development"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8lo8.jpg",
-    "rating": 91.68680822578972,
-    "rating_count": 2075,
+    "rating": 91.68608136376874,
+    "rating_count": 2077,
     "critic_rating": 100.0,
     "critic_count": 1,
-    "total_rating": 95.84340411289486
+    "total_rating": 95.84304068188436
    },
    "rows": [
     {
@@ -33076,11 +33076,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7f.jpg",
-    "rating": 92.72449620884721,
-    "rating_count": 3678,
+    "rating": 92.69165810443192,
+    "rating_count": 3681,
     "critic_rating": 91.53846153846153,
     "critic_count": 13,
-    "total_rating": 92.13147887365437
+    "total_rating": 92.11505982144672
    },
    "rows": [
     {
@@ -33212,11 +33212,11 @@
      "Naughty Dog"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa1gq.jpg",
-    "rating": 92.8377114322472,
-    "rating_count": 832,
+    "rating": 92.84231627789067,
+    "rating_count": 833,
     "critic_rating": 77.33333333333333,
     "critic_count": 12,
-    "total_rating": 85.08552238279026
+    "total_rating": 85.087824805612
    },
    "rows": [
     {
@@ -35094,11 +35094,11 @@
      "Core Design"
     ],
     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3hfx.jpg",
-    "rating": 80.51801826740318,
+    "rating": 80.51711886486123,
     "rating_count": 491,
     "critic_rating": 84.6,
     "critic_count": 1,
-    "total_rating": 82.55900913370158
+    "total_rating": 82.55855943243061
    },
    "rows": [
     {
